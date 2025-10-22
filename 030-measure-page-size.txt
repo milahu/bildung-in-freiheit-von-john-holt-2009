@@ -2,9 +2,9 @@
 
 # scan time: 603 seconds for 590 pages = 1.022 seconds per page
 # the last 2 pages are empty
-num_pages=592
-scan_x=147
-scan_y=231
+num_pages=354
+scan_x=146
+scan_y=230
 
 # add margin
 scan_x=$((scan_x + 10))
