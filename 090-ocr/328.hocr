@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.1' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "../070-deskew/328.tiff"; bbox 0 0 3465 5119; ppageno 0; scan_res 600 600'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 400 846 2807 4801">
+    <p class='ocr_par' id='par_1_1' lang='deu' title="bbox 88 846 2807 4801">
+     <span class='ocr_line' id='line_1_1' title="bbox 1497 846 1997 917; baseline 0 0; x_size 87.707359; x_descenders 17.707361; x_ascenders 17.824413">
+      <span class='ocrx_word' id='word_1_1' title='bbox 1497 846 1901 917; x_wconf 93'>ANHANG</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 1943 847 1997 917; x_wconf 91'>B</span>
+     </span>
+     <span class='ocr_line' id='line_1_2' title="bbox 692 1036 2807 1125; baseline -0 -17; x_size 89; x_descenders 18; x_ascenders 18">
+      <span class='ocrx_word' id='word_1_3' title='bbox 692 1038 1240 1110; x_wconf 92'>Fernschulen</span>
+      <span class='ocrx_word' id='word_1_4' title='bbox 1275 1036 1401 1109; x_wconf 96'>für</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 1433 1038 1597 1109; x_wconf 92'>den</span>
+      <span class='ocrx_word' id='word_1_6' title='bbox 1634 1037 2500 1125; x_wconf 92'>deutschsprachigen</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 2542 1037 2807 1107; x_wconf 95'>Raum</span>
+     </span>
+     <span class='ocr_line' id='line_1_3' title="bbox 403 1245 1402 1301; baseline -0.001 0; x_size 70.253967; x_descenders 14.253968; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_8' title='bbox 403 1245 683 1301; x_wconf 89'>Clonlara</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 711 1245 942 1300; x_wconf 96'>Schule</span>
+      <span class='ocrx_word' id='word_1_10' title='bbox 973 1245 1402 1300; x_wconf 96'>Deutschland</span>
+     </span>
+     <span class='ocr_line' id='line_1_4' title="bbox 406 1338 1727 1404; baseline -0.002 -8; x_size 71.253967; x_descenders 14.253968; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_11' title='bbox 406 1341 736 1396; x_wconf 96'>Dachauer</span>
+      <span class='ocrx_word' id='word_1_12' title='bbox 759 1338 988 1398; x_wconf 96'>Straße</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 1015 1340 1113 1404; x_wconf 96'>37,</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1142 1340 1380 1395; x_wconf 95'>80335</span>
+      <span class='ocrx_word' id='word_1_15' title='bbox 1412 1339 1727 1395; x_wconf 96'>München</span>
+     </span>
+     <span class='ocr_line' id='line_1_5' title="bbox 400 1436 1167 1504; baseline -0.001 -12; x_size 69.816849; x_descenders 14.09542; x_ascenders 14.188597">
+      <span class='ocrx_word' id='word_1_16' title='bbox 400 1437 531 1492; x_wconf 90'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_17' title='bbox 561 1436 701 1492; x_wconf 92'>089</span>
+      <span class='ocrx_word' id='word_1_18' title='bbox 723 1437 760 1504; x_wconf 92'>/</span>
+      <span class='ocrx_word' id='word_1_19' title='bbox 789 1436 1167 1492; x_wconf 96'>23513608</span>
+     </span>
+     <span class='ocr_line' id='line_1_6' title="bbox 402 1533 967 1588; baseline 0.002 -1; x_size 69.253967; x_descenders 14.253968; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_20' title='bbox 402 1533 967 1588; x_wconf 89' lang='eng'>www.clonlara.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_7' title="bbox 406 1628 2168 1697; baseline 0 -14; x_size 68; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_21' title='bbox 406 1629 1063 1697; x_wconf 91' lang='eng'>Deutschsprachiges</span>
+      <span class='ocrx_word' id='word_1_22' title='bbox 1093 1629 1445 1697; x_wconf 95' lang='eng'>Programm</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 1475 1629 1586 1683; x_wconf 93' lang='eng'>der</span>
+      <span class='ocrx_word' id='word_1_24' title='bbox 1611 1628 1890 1683; x_wconf 91' lang='eng'>Clonlara</span>
+      <span class='ocrx_word' id='word_1_25' title='bbox 1919 1628 2168 1683; x_wconf 96' lang='eng'>School.</span>
+     </span>
+     <span class='ocr_line' id='line_1_8' title="bbox 405 1723 1900 1792; baseline -0.001 -13; x_size 70; x_descenders 15; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_26' title='bbox 405 1723 889 1792; x_wconf 90' lang='eng'>Unterstutzung</span>
+      <span class='ocrx_word' id='word_1_27' title='bbox 910 1723 1007 1778; x_wconf 92' lang='eng'>fur</span>
+      <span class='ocrx_word' id='word_1_28' title='bbox 1035 1724 1900 1792; x_wconf 90' lang='eng'>Homeschooling-Familien.</span>
+     </span>
+     <span class='ocr_line' id='line_1_9' title="bbox 406 1915 1285 1970; baseline -0.001 0; x_size 67.914589; x_descenders 13.914588; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_29' title='bbox 406 1916 728 1970; x_wconf 93' lang='eng'>Deutsche</span>
+      <span class='ocrx_word' id='word_1_30' title='bbox 758 1915 1132 1970; x_wconf 90' lang='eng'>Fernschule</span>
+      <span class='ocrx_word' id='word_1_31' title='bbox 1159 1929 1214 1970; x_wconf 40' lang='eng'>e.</span>
+      <span class='ocrx_word' id='word_1_32' title='bbox 1229 1911 1285 1988; x_wconf 40' lang='eng'>V.</span>
+     </span>
+     <span class='ocr_line' id='line_1_10' title="bbox 406 2010 1610 2073; baseline 0 -10; x_size 67.914589; x_descenders 13.914588; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_33' title='bbox 406 2010 791 2065; x_wconf 95' lang='eng'>Frankfurter</span>
+      <span class='ocrx_word' id='word_1_34' title='bbox 814 2010 923 2065; x_wconf 96' lang='eng'>Str.</span>
+      <span class='ocrx_word' id='word_1_35' title='bbox 954 2010 1063 2073; x_wconf 96' lang='eng'>69,</span>
+      <span class='ocrx_word' id='word_1_36' title='bbox 1093 2010 1328 2064; x_wconf 92' lang='eng'>35578</span>
+      <span class='ocrx_word' id='word_1_37' title='bbox 1354 2011 1610 2064; x_wconf 92' lang='eng'>Wetzlar</span>
+     </span>
+     <span class='ocr_line' id='line_1_11' title="bbox 400 2104 1162 2171; baseline 0 -13; x_size 69.816849; x_descenders 14.09542; x_ascenders 14.188597">
+      <span class='ocrx_word' id='word_1_38' title='bbox 400 2105 531 2159; x_wconf 69' lang='eng'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_39' title='bbox 561 2104 796 2159; x_wconf 87' lang='eng'>06441</span>
+      <span class='ocrx_word' id='word_1_40' title='bbox 816 2105 853 2171; x_wconf 87' lang='eng'>/</span>
+      <span class='ocrx_word' id='word_1_41' title='bbox 880 2104 1162 2159; x_wconf 96' lang='eng'>921892</span>
+     </span>
+     <span class='ocr_line' id='line_1_12' title="bbox 402 2199 2436 2255; baseline 0 -1; x_size 68.914589; x_descenders 13.914588; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_42' title='bbox 402 2199 1344 2254; x_wconf 89' lang='eng'>df@deutsche-fernschule.de</span>
+      <span class='ocrx_word' id='word_1_43' title='bbox 1376 2231 1409 2236; x_wconf 77' lang='eng'>-</span>
+      <span class='ocrx_word' id='word_1_44' title='bbox 1440 2199 2436 2255; x_wconf 89' lang='eng'>www.deutsche-fernschule.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_13' title="bbox 403 2294 2621 2364; baseline 0 -15; x_size 70; x_descenders 14; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_45' title='bbox 403 2294 714 2350; x_wconf 96'>Christlich</span>
+      <span class='ocrx_word' id='word_1_46' title='bbox 742 2294 1014 2364; x_wconf 95'>geprägt,</span>
+      <span class='ocrx_word' id='word_1_47' title='bbox 1046 2294 1525 2364; x_wconf 96'>Unterstützung</span>
+      <span class='ocrx_word' id='word_1_48' title='bbox 1548 2295 1889 2350; x_wconf 92' lang='eng'>deutscher</span>
+      <span class='ocrx_word' id='word_1_49' title='bbox 1916 2295 2197 2350; x_wconf 96'>Familien</span>
+      <span class='ocrx_word' id='word_1_50' title='bbox 2229 2296 2304 2349; x_wconf 96' lang='eng'>im</span>
+      <span class='ocrx_word' id='word_1_51' title='bbox 2330 2296 2621 2351; x_wconf 96' lang='eng'>Ausland.</span>
+     </span>
+     <span class='ocr_line' id='line_1_14' title="bbox 401 2390 1090 2446; baseline 0 -1; x_size 68.914589; x_descenders 13.914588; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_52' title='bbox 401 2390 696 2446; x_wconf 96'>Staatlich</span>
+      <span class='ocrx_word' id='word_1_53' title='bbox 724 2391 1090 2446; x_wconf 96'>anerkannt.</span>
+     </span>
+     <span class='ocr_line' id='line_1_15' title="bbox 406 2582 937 2637; baseline 0 -1; x_size 67.914589; x_descenders 13.914588; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_54' title='bbox 406 2582 937 2637; x_wconf 91'>Flex-Fernschule</span>
+     </span>
+     <span class='ocr_line' id='line_1_16' title="bbox 403 2677 2455 2747; baseline 0 -15; x_size 70; x_descenders 14; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_55' title='bbox 403 2677 1333 2746; x_wconf 91'>Christophorus-Jugendwerk,</span>
+      <span class='ocrx_word' id='word_1_56' title='bbox 1366 2677 1602 2733; x_wconf 93'>79206</span>
+      <span class='ocrx_word' id='word_1_57' title='bbox 1632 2677 2455 2747; x_wconf 92'>Breisach-Oberrimsingen</span>
+     </span>
+     <span class='ocr_line' id='line_1_17' title="bbox 400 2773 2004 2841; baseline 0.001 -14; x_size 69; x_descenders 13; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_58' title='bbox 400 2774 531 2828; x_wconf 92'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_59' title='bbox 560 2773 790 2829; x_wconf 92'>07664</span>
+      <span class='ocrx_word' id='word_1_60' title='bbox 811 2775 848 2841; x_wconf 92'>/</span>
+      <span class='ocrx_word' id='word_1_61' title='bbox 876 2773 1114 2829; x_wconf 93'>50540</span>
+      <span class='ocrx_word' id='word_1_62' title='bbox 1146 2805 1179 2810; x_wconf 87' lang='eng'>-</span>
+      <span class='ocrx_word' id='word_1_63' title='bbox 1210 2773 2004 2829; x_wconf 91' lang='eng'>www.flex-fernschule.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_18' title="bbox 400 2868 2155 2937; baseline 0.001 -14; x_size 69; x_descenders 14; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_64' title='bbox 400 2869 842 2937; x_wconf 96'>Vorbereitung</span>
+      <span class='ocrx_word' id='word_1_65' title='bbox 865 2868 976 2924; x_wconf 92'>auf</span>
+      <span class='ocrx_word' id='word_1_66' title='bbox 1002 2869 1225 2936; x_wconf 92'>Haupt-</span>
+      <span class='ocrx_word' id='word_1_67' title='bbox 1254 2870 1375 2923; x_wconf 93'>und</span>
+      <span class='ocrx_word' id='word_1_68' title='bbox 1409 2868 2155 2924; x_wconf 91'>Realschulabschlüsse.</span>
+     </span>
+     <span class='ocr_line' id='line_1_19' title="bbox 406 3058 1639 3126; baseline 0.001 -14; x_size 69; x_descenders 13; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_69' title='bbox 406 3058 482 3114; x_wconf 69' lang='eng'>IIS</span>
+      <span class='ocrx_word' id='word_1_70' title='bbox 514 3090 547 3095; x_wconf 51' lang='eng'>-</span>
+      <span class='ocrx_word' id='word_1_71' title='bbox 582 3060 821 3114; x_wconf 96' lang='eng'>Institut</span>
+      <span class='ocrx_word' id='word_1_72' title='bbox 843 3058 939 3113; x_wconf 93'>für</span>
+      <span class='ocrx_word' id='word_1_73' title='bbox 967 3059 1401 3126; x_wconf 91'>Lernsysteme</span>
+      <span class='ocrx_word' id='word_1_74' title='bbox 1428 3058 1639 3114; x_wconf 96'>GmbH</span>
+     </span>
+     <span class='ocr_line' id='line_1_20' title="bbox 406 3154 1684 3222; baseline 0 -14; x_size 68; x_descenders 14; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_75' title='bbox 406 3155 768 3209; x_wconf 91'>Doberaner</span>
+      <span class='ocrx_word' id='word_1_76' title='bbox 792 3155 940 3222; x_wconf 94'>Weg</span>
+      <span class='ocrx_word' id='word_1_77' title='bbox 965 3154 1074 3217; x_wconf 95'>20,</span>
+      <span class='ocrx_word' id='word_1_78' title='bbox 1105 3154 1335 3209; x_wconf 96'>22143</span>
+      <span class='ocrx_word' id='word_1_79' title='bbox 1367 3155 1684 3222; x_wconf 96'>Hamburg</span>
+     </span>
+     <span class='ocr_line' id='line_1_21' title="bbox 400 3248 1639 3315; baseline 0 -13; x_size 67; x_descenders 13; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_80' title='bbox 400 3249 530 3303; x_wconf 91' lang='eng'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_81' title='bbox 560 3248 701 3303; x_wconf 92'>040</span>
+      <span class='ocrx_word' id='word_1_82' title='bbox 722 3250 759 3315; x_wconf 92'>/</span>
+      <span class='ocrx_word' id='word_1_83' title='bbox 788 3248 1018 3303; x_wconf 96'>67570</span>
+      <span class='ocrx_word' id='word_1_84' title='bbox 1050 3248 1175 3302; x_wconf 93' lang='eng'>177</span>
+      <span class='ocrx_word' id='word_1_85' title='bbox 1211 3281 1243 3285; x_wconf 83'>-</span>
+      <span class='ocrx_word' id='word_1_86' title='bbox 1275 3250 1639 3303; x_wconf 89' lang='eng'>www.ils.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_22' title="bbox 401 3342 2500 3410; baseline 0 -14; x_size 67; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_87' title='bbox 401 3342 1001 3404; x_wconf 92'>Schulabschlüsse,</span>
+      <span class='ocrx_word' id='word_1_88' title='bbox 1035 3342 1410 3410; x_wconf 96'>Lehrgänge,</span>
+      <span class='ocrx_word' id='word_1_89' title='bbox 1438 3343 1916 3409; x_wconf 96'>Weiterbildung</span>
+      <span class='ocrx_word' id='word_1_90' title='bbox 1942 3343 2017 3395; x_wconf 96'>im</span>
+      <span class='ocrx_word' id='word_1_91' title='bbox 2051 3343 2500 3396; x_wconf 96'>Fernstudium.</span>
+     </span>
+     <span class='ocr_line' id='line_1_23' title="bbox 406 3531 2322 3599; baseline 0 -14; x_size 67; x_descenders 13; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_92' title='bbox 406 3531 1101 3599; x_wconf 88'>Philadelphia-Schule.</span>
+      <span class='ocrx_word' id='word_1_93' title='bbox 1134 3532 1333 3586; x_wconf 93'>Freies</span>
+      <span class='ocrx_word' id='word_1_94' title='bbox 1360 3532 1751 3586; x_wconf 92'>christliches</span>
+      <span class='ocrx_word' id='word_1_95' title='bbox 1780 3532 2322 3586; x_wconf 91'>Heimschulwerk.</span>
+     </span>
+     <span class='ocr_line' id='line_1_24' title="bbox 403 3626 1422 3695; baseline 0 -14; x_size 69; x_descenders 14; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_96' title='bbox 403 3626 764 3681; x_wconf 88'>Grabettstr.</span>
+      <span class='ocrx_word' id='word_1_97' title='bbox 793 3626 903 3689; x_wconf 95'>48,</span>
+      <span class='ocrx_word' id='word_1_98' title='bbox 934 3626 1168 3681; x_wconf 93'>57080</span>
+      <span class='ocrx_word' id='word_1_99' title='bbox 1193 3626 1422 3695; x_wconf 96'>Siegen</span>
+     </span>
+     <span class='ocr_line' id='line_1_25' title="bbox 400 3721 2154 3788; baseline 0 -13; x_size 67; x_descenders 13; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_100' title='bbox 400 3722 531 3776; x_wconf 91'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_101' title='bbox 561 3721 798 3788; x_wconf 87'>0271</span>
+      <span class='ocrx_word' id='word_1_102' title='bbox 771 3717 804 3792; x_wconf 87'>/</span>
+      <span class='ocrx_word' id='word_1_103' title='bbox 826 3721 1097 3776; x_wconf 92'>387431</span>
+      <span class='ocrx_word' id='word_1_104' title='bbox 1129 3752 1161 3757; x_wconf 88'>-</span>
+      <span class='ocrx_word' id='word_1_105' title='bbox 1193 3722 2154 3788; x_wconf 90'>www.philadelphia-schule.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_26' title="bbox 403 3815 2083 3884; baseline -0.002 -12.474; x_size 68; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_106' title='bbox 403 3815 718 3870; x_wconf 96'>Christlich</span>
+      <span class='ocrx_word' id='word_1_107' title='bbox 747 3815 1046 3884; x_wconf 93'>geprägte</span>
+      <span class='ocrx_word' id='word_1_108' title='bbox 1077 3816 1467 3879; x_wconf 91'>Fernschule,</span>
+      <span class='ocrx_word' id='word_1_109' title='bbox 1500 3815 2083 3870; x_wconf 91'>Unterrichtshilfen.</span>
+     </span>
+     <span class='ocr_line' id='line_1_27' title="bbox 402 4006 1441 4061; baseline -0.001 -1; x_size 67.914589; x_descenders 13.914588; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_110' title='bbox 402 4007 1135 4061; x_wconf 90'>Web-Individualschule</span>
+      <span class='ocrx_word' id='word_1_111' title='bbox 1166 4006 1441 4060; x_wconf 96'>Bochum</span>
+     </span>
+     <span class='ocr_line' id='line_1_28' title="bbox 406 4099 1705 4162; baseline -0.001 -9; x_size 67.575211; x_descenders 13.575209; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_112' title='bbox 406 4099 933 4154; x_wconf 91'>Hermannshöhe</span>
+      <span class='ocrx_word' id='word_1_113' title='bbox 963 4100 1060 4162; x_wconf 92'>7c,</span>
+      <span class='ocrx_word' id='word_1_114' title='bbox 1093 4099 1397 4154; x_wconf 96'>D-44789</span>
+      <span class='ocrx_word' id='word_1_115' title='bbox 1428 4100 1705 4154; x_wconf 96'>Bochum</span>
+     </span>
+     <span class='ocr_line' id='line_1_29' title="bbox 400 4193 2514 4264; baseline 0 -17; x_size 69.816849; x_descenders 14.09542; x_ascenders 14.188597">
+      <span class='ocrx_word' id='word_1_116' title='bbox 400 4195 531 4249; x_wconf 90'>Tel.:</span>
+      <span class='ocrx_word' id='word_1_117' title='bbox 561 4194 751 4248; x_wconf 91'>0234</span>
+      <span class='ocrx_word' id='word_1_118' title='bbox 771 4195 809 4261; x_wconf 91'>/</span>
+      <span class='ocrx_word' id='word_1_119' title='bbox 837 4193 1216 4248; x_wconf 96'>29879962</span>
+      <span class='ocrx_word' id='word_1_120' title='bbox 2512 4262 2514 4264; x_wconf 74' lang='eng'>|</span>
+     </span>
+     <span class='ocr_line' id='line_1_30' title="bbox 402 4288 1413 4343; baseline 0 -1; x_size 67.914589; x_descenders 13.914588; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_121' title='bbox 402 4288 1413 4343; x_wconf 88' lang='eng'>www.web-individualschule.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_31' title="bbox 407 4382 2698 4451; baseline -0.001 -14; x_size 68; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_122' title='bbox 407 4384 960 4446; x_wconf 90' lang='eng'>Lernmaterialien,</span>
+      <span class='ocrx_word' id='word_1_123' title='bbox 987 4383 1429 4451; x_wconf 96'>Vorbereitung</span>
+      <span class='ocrx_word' id='word_1_124' title='bbox 1452 4382 1563 4437; x_wconf 93' lang='eng'>auf</span>
+      <span class='ocrx_word' id='word_1_125' title='bbox 1590 4383 1812 4449; x_wconf 92' lang='eng'>Haupt-</span>
+      <span class='ocrx_word' id='word_1_126' title='bbox 1840 4383 1963 4436; x_wconf 93' lang='eng'>und</span>
+      <span class='ocrx_word' id='word_1_127' title='bbox 1996 4383 2698 4436; x_wconf 44' lang='eng'>Realschulabschluss.</span>
+     </span>
+     <span class='ocr_line' id='line_1_32' title="bbox 406 4737 566 4801; baseline 0 0; x_size 80.18959; x_descenders 16.189587; x_ascenders 16.296606">
+      <span class='ocrx_word' id='word_1_128' title='bbox 406 4737 566 4801; x_wconf 95' lang='eng'>328</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>

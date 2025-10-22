@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.1' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "../070-deskew/004.tiff"; bbox 0 0 3442 5135; ppageno 0; scan_res 600 600'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 1120 3039 2503 4493">
+    <p class='ocr_par' id='par_1_1' lang='deu' title="bbox 1120 3039 2503 4493">
+     <span class='ocr_line' id='line_1_1' title="bbox 1421 3039 2199 3091; baseline 0.001 -1; x_size 64.805237; x_descenders 13.805239; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_1' title='bbox 1421 3039 1539 3091; x_wconf 96'>Alle</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 1568 3039 1789 3091; x_wconf 96'>Rechte</span>
+      <span class='ocrx_word' id='word_1_3' title='bbox 1814 3040 2199 3091; x_wconf 95'>vorbehalten</span>
+     </span>
+     <span class='ocr_line' id='line_1_2' title="bbox 1120 3148 2501 3213; baseline 0 -13; x_size 66; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_4' title='bbox 1120 3148 1252 3200; x_wconf 96'>Titel</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 1280 3149 1385 3200; x_wconf 96'>der</span>
+      <span class='ocrx_word' id='word_1_6' title='bbox 1409 3148 1956 3213; x_wconf 93'>Originalausgabe:</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 1982 3149 2170 3200; x_wconf 91'>Teach</span>
+      <span class='ocrx_word' id='word_1_8' title='bbox 2196 3149 2341 3200; x_wconf 96'>Your</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 2365 3148 2501 3200; x_wconf 95'>Own</span>
+     </span>
+     <span class='ocr_line' id='line_1_3' title="bbox 1444 3257 2185 3323; baseline 0.001 -14; x_size 65; x_descenders 13; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_10' title='bbox 1444 3257 1749 3309; x_wconf 96'>Deutsche</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 1778 3257 2185 3323; x_wconf 96'>Erstausgabe</span>
+     </span>
+     <span class='ocr_line' id='line_1_4' title="bbox 1247 3365 2377 3429; baseline 0 -14; x_size 59; x_descenders 9; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_12' title='bbox 1247 3365 1301 3415; x_wconf 96'>©</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 1328 3365 1506 3415; x_wconf 92'>2009</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1536 3366 1605 3428; x_wconf 96'>by</span>
+      <span class='ocrx_word' id='word_1_15' title='bbox 1629 3365 1856 3415; x_wconf 96'>Genius</span>
+      <span class='ocrx_word' id='word_1_16' title='bbox 1879 3366 2097 3429; x_wconf 96'>Verlag,</span>
+      <span class='ocrx_word' id='word_1_17' title='bbox 2128 3366 2377 3415; x_wconf 96'>Bremen</span>
+     </span>
+     <span class='ocr_line' id='line_1_5' title="bbox 1457 3473 2167 3536; baseline 0.003 -14; x_size 64; x_descenders 13; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_18' title='bbox 1457 3473 2167 3536; x_wconf 88'>www.genius-verlag.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_6' title="bbox 1456 3579 2171 3645; baseline 0.001 -15; x_size 65; x_descenders 14; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_19' title='bbox 1456 3579 2171 3645; x_wconf 91'>info@genius-verlag.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_7' title="bbox 1129 3796 2503 3856; baseline -0.001 -9; x_size 63.45126; x_descenders 13.451259; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_20' title='bbox 1129 3797 1410 3848; x_wconf 96'>Lektorat:</span>
+      <span class='ocrx_word' id='word_1_21' title='bbox 1441 3797 1609 3847; x_wconf 96'>Luise</span>
+      <span class='ocrx_word' id='word_1_22' title='bbox 1638 3797 1842 3856; x_wconf 96'>Fuchs,</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 1868 3796 2085 3847; x_wconf 93'>Tilman</span>
+      <span class='ocrx_word' id='word_1_24' title='bbox 2117 3796 2503 3848; x_wconf 92'>Neubronner</span>
+     </span>
+     <span class='ocr_line' id='line_1_8' title="bbox 1372 3904 2259 3967; baseline 0 -13; x_size 63; x_descenders 13; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_25' title='bbox 1372 3905 1599 3967; x_wconf 96'>Layout:</span>
+      <span class='ocrx_word' id='word_1_26' title='bbox 1625 3904 1841 3955; x_wconf 93'>Tilman</span>
+      <span class='ocrx_word' id='word_1_27' title='bbox 1873 3904 2259 3955; x_wconf 92'>Neubronner</span>
+     </span>
+     <span class='ocr_line' id='line_1_9' title="bbox 1166 4005 2460 4065; baseline 0.001 -9; x_size 64.805237; x_descenders 13.805239; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_28' title='bbox 1166 4005 1364 4057; x_wconf 96'>Cover:</span>
+      <span class='ocrx_word' id='word_1_29' title='bbox 1395 4006 1560 4057; x_wconf 93'>Petra</span>
+      <span class='ocrx_word' id='word_1_30' title='bbox 1592 4006 1821 4065; x_wconf 90'>Friebel,</span>
+      <span class='ocrx_word' id='word_1_31' title='bbox 1848 4005 2460 4057; x_wconf 89'>www.friebelarts.de</span>
+     </span>
+     <span class='ocr_line' id='line_1_10' title="bbox 1214 4119 2416 4191; baseline -0.001 -21; x_size 72; x_descenders 21; x_ascenders 13">
+      <span class='ocrx_word' id='word_1_32' title='bbox 1214 4119 1417 4170; x_wconf 93'>Druck:</span>
+      <span class='ocrx_word' id='word_1_33' title='bbox 1449 4119 1640 4191; x_wconf 91'>Finidr,</span>
+      <span class='ocrx_word' id='word_1_34' title='bbox 1666 4119 2106 4170; x_wconf 96'>Tschechische</span>
+      <span class='ocrx_word' id='word_1_35' title='bbox 2135 4119 2416 4182; x_wconf 95'>Republik</span>
+     </span>
+     <span class='ocr_line' id='line_1_11' title="bbox 1479 4226 2149 4291; baseline 0.001 -14; x_size 66; x_descenders 14; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_36' title='bbox 1479 4226 1533 4277; x_wconf 95'>1.</span>
+      <span class='ocrx_word' id='word_1_37' title='bbox 1559 4226 1800 4291; x_wconf 96'>Auflage</span>
+      <span class='ocrx_word' id='word_1_38' title='bbox 1830 4227 1942 4278; x_wconf 95'>Mai</span>
+      <span class='ocrx_word' id='word_1_39' title='bbox 1971 4226 2149 4278; x_wconf 95'>2009</span>
+     </span>
+     <span class='ocr_line' id='line_1_12' title="bbox 1394 4441 2234 4493; baseline 0 0; x_size 66.180374; x_descenders 13.769841; x_ascenders 13.510527">
+      <span class='ocrx_word' id='word_1_40' title='bbox 1394 4441 1547 4493; x_wconf 93'>ISBN</span>
+      <span class='ocrx_word' id='word_1_41' title='bbox 1576 4441 2234 4493; x_wconf 92'>978-3-934719-29-3</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>

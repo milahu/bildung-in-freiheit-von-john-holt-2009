@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.1' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "../070-deskew/090.tiff"; bbox 0 0 3468 5140; ppageno 0; scan_res 600 600'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 402 402 3104 4815">
+    <p class='ocr_par' id='par_1_1' lang='deu' title="bbox 582 402 2840 482">
+     <span class='ocr_line' id='line_1_1' title="bbox 582 402 2840 482; baseline -0.002 -14; x_size 80; x_descenders 17; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_1' title='bbox 582 405 874 468; x_wconf 96'>Werden</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 905 404 1023 467; x_wconf 96'>die</span>
+      <span class='ocrx_word' id='word_1_3' title='bbox 1054 404 1319 467; x_wconf 96'>Kinder</span>
+      <span class='ocrx_word' id='word_1_4' title='bbox 1343 403 1822 482; x_wconf 96'>Gelegenheit</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 1848 403 2112 475; x_wconf 96'>haben,</span>
+      <span class='ocrx_word' id='word_1_6' title='bbox 2150 402 2376 480; x_wconf 96'>Dinge</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 2401 418 2493 464; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_8' title='bbox 2524 405 2666 474; x_wconf 96'>tun,</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 2707 416 2840 463; x_wconf 96'>von</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_2' lang='deu' title="bbox 574 510 2987 593">
+     <span class='ocr_line' id='line_1_2' title="bbox 574 510 2987 593; baseline -0.002 -15; x_size 79; x_descenders 16; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_10' title='bbox 574 515 819 578; x_wconf 96'>denen</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 847 514 961 577; x_wconf 95'>sie</span>
+      <span class='ocrx_word' id='word_1_12' title='bbox 984 513 1322 593; x_wconf 95'>glauben,</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 1359 513 1546 576; x_wconf 96'>dass</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1572 512 1687 576; x_wconf 96'>sie</span>
+      <span class='ocrx_word' id='word_1_15' title='bbox 1713 512 1827 575; x_wconf 96'>sie</span>
+      <span class='ocrx_word' id='word_1_16' title='bbox 1856 511 2054 575; x_wconf 96'>nicht</span>
+      <span class='ocrx_word' id='word_1_17' title='bbox 2081 516 2206 575; x_wconf 95'>tun</span>
+      <span class='ocrx_word' id='word_1_18' title='bbox 2241 511 2506 584; x_wconf 95'>wollen,</span>
+      <span class='ocrx_word' id='word_1_19' title='bbox 2545 510 2696 574; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_20' title='bbox 2722 510 2987 583; x_wconf 96'>lernen,</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_3' lang='deu' title="bbox 402 621 3104 2560">
+     <span class='ocr_line' id='line_1_3' title="bbox 574 621 2086 703; baseline -0.002 -16; x_size 81; x_descenders 17; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_21' title='bbox 574 625 723 688; x_wconf 96'>ihre</span>
+      <span class='ocrx_word' id='word_1_22' title='bbox 746 624 1177 703; x_wconf 96'>Abneigung</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 1199 624 1423 687; x_wconf 96'>davor</span>
+      <span class='ocrx_word' id='word_1_24' title='bbox 1441 639 1533 686; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_25' title='bbox 1565 621 2086 686; x_wconf 96'>überwinden?</span>
+     </span>
+     <span class='ocr_line' id='line_1_4' title="bbox 402 827 3099 920; baseline -0.002 -15; x_size 78; x_descenders 16; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_26' title='bbox 402 844 723 906; x_wconf 96'>Antwort:</span>
+      <span class='ocrx_word' id='word_1_27' title='bbox 756 843 860 905; x_wconf 96'>Ich</span>
+      <span class='ocrx_word' id='word_1_28' title='bbox 887 840 1069 907; x_wconf 96'>weiß</span>
+      <span class='ocrx_word' id='word_1_29' title='bbox 1097 842 1285 904; x_wconf 96'>nicht</span>
+      <span class='ocrx_word' id='word_1_30' title='bbox 1306 851 1564 920; x_wconf 96'>genau,</span>
+      <span class='ocrx_word' id='word_1_31' title='bbox 1592 841 1720 903; x_wconf 96'>wie</span>
+      <span class='ocrx_word' id='word_1_32' title='bbox 1745 841 1954 904; x_wconf 96'>diese</span>
+      <span class='ocrx_word' id='word_1_33' title='bbox 1984 841 2192 918; x_wconf 96'>Frage</span>
+      <span class='ocrx_word' id='word_1_34' title='bbox 2217 840 2534 918; x_wconf 96'>gemeint</span>
+      <span class='ocrx_word' id='word_1_35' title='bbox 2561 840 2665 902; x_wconf 96'>ist.</span>
+      <span class='ocrx_word' id='word_1_36' title='bbox 2691 827 2872 902; x_wconf 96'>Aber</span>
+      <span class='ocrx_word' id='word_1_37' title='bbox 2895 854 3099 902; x_wconf 96'>wenn</span>
+     </span>
+     <span class='ocr_line' id='line_1_5' title="bbox 402 947 3099 1029; baseline -0.002 -14; x_size 83; x_descenders 18; x_ascenders 17">
+      <span class='ocrx_word' id='word_1_38' title='bbox 402 952 512 1015; x_wconf 96'>sie</span>
+      <span class='ocrx_word' id='word_1_39' title='bbox 543 950 803 1015; x_wconf 93'>darauf</span>
+      <span class='ocrx_word' id='word_1_40' title='bbox 829 951 1103 1025; x_wconf 92'>abzielt,</span>
+      <span class='ocrx_word' id='word_1_41' title='bbox 1137 951 1230 1014; x_wconf 96'>ob</span>
+      <span class='ocrx_word' id='word_1_42' title='bbox 1265 950 1532 1024; x_wconf 96'>Kinder,</span>
+      <span class='ocrx_word' id='word_1_43' title='bbox 1566 950 1682 1014; x_wconf 96'>die</span>
+      <span class='ocrx_word' id='word_1_44' title='bbox 1716 950 1905 1013; x_wconf 96'>nicht</span>
+      <span class='ocrx_word' id='word_1_45' title='bbox 1933 964 2053 1013; x_wconf 96'>zur</span>
+      <span class='ocrx_word' id='word_1_46' title='bbox 2080 948 2345 1013; x_wconf 96'>Schule</span>
+      <span class='ocrx_word' id='word_1_47' title='bbox 2375 949 2635 1029; x_wconf 96'>gehen,</span>
+      <span class='ocrx_word' id='word_1_48' title='bbox 2660 949 2734 1027; x_wconf 96'>je</span>
+      <span class='ocrx_word' id='word_1_49' title='bbox 2764 947 3099 1012; x_wconf 96'>erfahren</span>
+     </span>
+     <span class='ocr_line' id='line_1_6' title="bbox 404 1059 3098 1139; baseline -0.001 -15; x_size 79; x_descenders 17; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_50' title='bbox 404 1062 710 1134; x_wconf 96'>werden,</span>
+      <span class='ocrx_word' id='word_1_51' title='bbox 743 1062 871 1124; x_wconf 96'>wie</span>
+      <span class='ocrx_word' id='word_1_52' title='bbox 903 1076 991 1124; x_wconf 96'>es</span>
+      <span class='ocrx_word' id='word_1_53' title='bbox 1026 1061 1132 1134; x_wconf 93'>ist,</span>
+      <span class='ocrx_word' id='word_1_54' title='bbox 1165 1060 1443 1139; x_wconf 93'>widrige</span>
+      <span class='ocrx_word' id='word_1_55' title='bbox 1478 1060 1619 1123; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_56' title='bbox 1653 1060 2247 1137; x_wconf 96'>anspruchsvolle</span>
+      <span class='ocrx_word' id='word_1_57' title='bbox 2283 1059 2502 1138; x_wconf 96'>Dinge</span>
+      <span class='ocrx_word' id='word_1_58' title='bbox 2533 1075 2615 1121; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_59' title='bbox 2647 1064 2797 1132; x_wconf 96'>tun,</span>
+      <span class='ocrx_word' id='word_1_60' title='bbox 2835 1073 2952 1121; x_wconf 96'>um</span>
+      <span class='ocrx_word' id='word_1_61' title='bbox 2987 1059 3098 1121; x_wconf 96'>ein</span>
+     </span>
+     <span class='ocr_line' id='line_1_7' title="bbox 403 1168 3102 1249; baseline -0.001 -16; x_size 78; x_descenders 16; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_62' title='bbox 403 1171 1018 1249; x_wconf 91'>selbstgesetztes</span>
+      <span class='ocrx_word' id='word_1_63' title='bbox 1043 1170 1174 1232; x_wconf 95'>Ziel</span>
+      <span class='ocrx_word' id='word_1_64' title='bbox 1204 1185 1287 1232; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_65' title='bbox 1316 1169 1703 1241; x_wconf 96'>erreichen,</span>
+      <span class='ocrx_word' id='word_1_66' title='bbox 1732 1169 1927 1231; x_wconf 96'>dann</span>
+      <span class='ocrx_word' id='word_1_67' title='bbox 1960 1169 2179 1231; x_wconf 95'>lautet</span>
+      <span class='ocrx_word' id='word_1_68' title='bbox 2207 1168 2445 1231; x_wconf 95'>meine</span>
+      <span class='ocrx_word' id='word_1_69' title='bbox 2469 1168 2794 1231; x_wconf 95'>Antwort:</span>
+      <span class='ocrx_word' id='word_1_70' title='bbox 2820 1168 2923 1230; x_wconf 96'>Ja.</span>
+      <span class='ocrx_word' id='word_1_71' title='bbox 2957 1168 3102 1230; x_wconf 96'>Das</span>
+     </span>
+     <span class='ocr_line' id='line_1_8' title="bbox 409 1277 3102 1357; baseline -0.001 -16; x_size 79; x_descenders 17; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_72' title='bbox 409 1279 640 1341; x_wconf 96'>Leben</span>
+      <span class='ocrx_word' id='word_1_73' title='bbox 681 1279 769 1342; x_wconf 96'>ist</span>
+      <span class='ocrx_word' id='word_1_74' title='bbox 798 1279 923 1341; x_wconf 96'>voll</span>
+      <span class='ocrx_word' id='word_1_75' title='bbox 959 1293 1093 1341; x_wconf 96'>von</span>
+      <span class='ocrx_word' id='word_1_76' title='bbox 1130 1278 1532 1357; x_wconf 96'>derartigen</span>
+      <span class='ocrx_word' id='word_1_77' title='bbox 1567 1277 2172 1356; x_wconf 95'>Anforderungen.</span>
+      <span class='ocrx_word' id='word_1_78' title='bbox 2206 1277 2594 1355; x_wconf 96'>Allerdings</span>
+      <span class='ocrx_word' id='word_1_79' title='bbox 2630 1277 2719 1340; x_wconf 96'>ist</span>
+      <span class='ocrx_word' id='word_1_80' title='bbox 2749 1291 2838 1339; x_wconf 96'>es</span>
+      <span class='ocrx_word' id='word_1_81' title='bbox 2872 1281 3102 1339; x_wconf 96'>etwas</span>
+     </span>
+     <span class='ocr_line' id='line_1_9' title="bbox 405 1386 3102 1462; baseline -0.001 -11; x_size 75; x_descenders 12; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_82' title='bbox 405 1388 741 1462; x_wconf 95'>anderes,</span>
+      <span class='ocrx_word' id='word_1_83' title='bbox 769 1403 973 1451; x_wconf 96'>wenn</span>
+      <span class='ocrx_word' id='word_1_84' title='bbox 1006 1402 1171 1450; x_wconf 96'>man</span>
+      <span class='ocrx_word' id='word_1_85' title='bbox 1201 1392 1429 1451; x_wconf 96'>etwas</span>
+      <span class='ocrx_word' id='word_1_86' title='bbox 1451 1392 1577 1450; x_wconf 96'>tun</span>
+      <span class='ocrx_word' id='word_1_87' title='bbox 1610 1402 1817 1450; x_wconf 93'>muss</span>
+      <span class='ocrx_word' id='word_1_88' title='bbox 1849 1422 1887 1429; x_wconf 91'>-</span>
+      <span class='ocrx_word' id='word_1_89' title='bbox 1923 1387 2062 1450; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_90' title='bbox 2096 1387 2155 1449; x_wconf 95'>in</span>
+      <span class='ocrx_word' id='word_1_91' title='bbox 2184 1387 2325 1450; x_wconf 95'>den</span>
+      <span class='ocrx_word' id='word_1_92' title='bbox 2353 1386 2664 1450; x_wconf 96'>Schulen</span>
+      <span class='ocrx_word' id='word_1_93' title='bbox 2697 1386 2991 1449; x_wconf 96'>handelt</span>
+      <span class='ocrx_word' id='word_1_94' title='bbox 3014 1401 3102 1449; x_wconf 96'>es</span>
+     </span>
+     <span class='ocr_line' id='line_1_10' title="bbox 403 1496 3101 1576; baseline -0.001 -15; x_size 80; x_descenders 17; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_95' title='bbox 403 1498 555 1561; x_wconf 96'>sich</span>
+      <span class='ocrx_word' id='word_1_96' title='bbox 595 1498 807 1561; x_wconf 95'>dabei</span>
+      <span class='ocrx_word' id='word_1_97' title='bbox 849 1497 1062 1560; x_wconf 95'>meist</span>
+      <span class='ocrx_word' id='word_1_98' title='bbox 1100 1512 1216 1560; x_wconf 96'>um</span>
+      <span class='ocrx_word' id='word_1_99' title='bbox 1255 1502 1485 1560; x_wconf 93'>etwas</span>
+      <span class='ocrx_word' id='word_1_100' title='bbox 1524 1497 1975 1576; x_wconf 91'>Unsinniges,</span>
+      <span class='ocrx_word' id='word_1_101' title='bbox 2019 1497 2521 1576; x_wconf 92'>Langweiliges</span>
+      <span class='ocrx_word' id='word_1_102' title='bbox 2563 1532 2626 1570; x_wconf 86'>-,</span>
+      <span class='ocrx_word' id='word_1_103' title='bbox 2669 1511 2795 1559; x_wconf 95' lang='eng'>nur</span>
+      <span class='ocrx_word' id='word_1_104' title='bbox 2827 1496 2974 1559; x_wconf 96'>weil</span>
+      <span class='ocrx_word' id='word_1_105' title='bbox 3013 1511 3101 1559; x_wconf 96' lang='eng'>es</span>
+     </span>
+     <span class='ocr_line' id='line_1_11' title="bbox 405 1605 3104 1685; baseline -0 -16; x_size 80; x_descenders 17; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_106' title='bbox 405 1607 642 1669; x_wconf 95'>einem</span>
+      <span class='ocrx_word' id='word_1_107' title='bbox 681 1606 1150 1685; x_wconf 96'>aufgetragen</span>
+      <span class='ocrx_word' id='word_1_108' title='bbox 1187 1606 1344 1669; x_wconf 95'>wird</span>
+      <span class='ocrx_word' id='word_1_109' title='bbox 1386 1606 1527 1669; x_wconf 95'>und</span>
+      <span class='ocrx_word' id='word_1_110' title='bbox 1569 1621 1735 1669; x_wconf 96'>man</span>
+      <span class='ocrx_word' id='word_1_111' title='bbox 1777 1605 2085 1669; x_wconf 96'>bestraft</span>
+      <span class='ocrx_word' id='word_1_112' title='bbox 2117 1606 2297 1679; x_wconf 95'>wird,</span>
+      <span class='ocrx_word' id='word_1_113' title='bbox 2334 1621 2541 1668; x_wconf 96'>wenn</span>
+      <span class='ocrx_word' id='word_1_114' title='bbox 2583 1621 2748 1668; x_wconf 96'>man</span>
+      <span class='ocrx_word' id='word_1_115' title='bbox 2787 1621 2876 1668; x_wconf 96'>es</span>
+      <span class='ocrx_word' id='word_1_116' title='bbox 2914 1605 3104 1668; x_wconf 96'>nicht</span>
+     </span>
+     <span class='ocr_line' id='line_1_12' title="bbox 402 1715 3097 1788; baseline -0.001 -10; x_size 85.545837; x_descenders 22.545834; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_117' title='bbox 402 1720 529 1778; x_wconf 96'>tut.</span>
+      <span class='ocrx_word' id='word_1_118' title='bbox 570 1716 789 1778; x_wconf 96'>Dabei</span>
+      <span class='ocrx_word' id='word_1_119' title='bbox 830 1716 918 1778; x_wconf 96'>ist</span>
+      <span class='ocrx_word' id='word_1_120' title='bbox 950 1730 1038 1778; x_wconf 93'>es</span>
+      <span class='ocrx_word' id='word_1_121' title='bbox 1072 1716 1378 1788; x_wconf 92'>einerlei,</span>
+      <span class='ocrx_word' id='word_1_122' title='bbox 1416 1715 1510 1778; x_wconf 96'>ob</span>
+      <span class='ocrx_word' id='word_1_123' title='bbox 1543 1715 1696 1778; x_wconf 96'>sich</span>
+      <span class='ocrx_word' id='word_1_124' title='bbox 1733 1715 1845 1778; x_wconf 96'>ein</span>
+      <span class='ocrx_word' id='word_1_125' title='bbox 1887 1715 2057 1778; x_wconf 96'>Kind</span>
+      <span class='ocrx_word' id='word_1_126' title='bbox 2095 1715 2262 1778; x_wconf 93'>dem</span>
+      <span class='ocrx_word' id='word_1_127' title='bbox 2299 1715 2705 1778; x_wconf 91'>widersetzt</span>
+      <span class='ocrx_word' id='word_1_128' title='bbox 2737 1715 2915 1778; x_wconf 96'>oder</span>
+      <span class='ocrx_word' id='word_1_129' title='bbox 2944 1715 3097 1778; x_wconf 96'>sich</span>
+     </span>
+     <span class='ocr_line' id='line_1_13' title="bbox 405 1824 3103 1903; baseline 0 -16; x_size 79; x_descenders 16; x_ascenders 14">
+      <span class='ocrx_word' id='word_1_130' title='bbox 405 1825 571 1888; x_wconf 95'>dem</span>
+      <span class='ocrx_word' id='word_1_131' title='bbox 605 1825 829 1888; x_wconf 95'>Druck</span>
+      <span class='ocrx_word' id='word_1_132' title='bbox 857 1824 1092 1903; x_wconf 96'>beugt,</span>
+      <span class='ocrx_word' id='word_1_133' title='bbox 1122 1825 1313 1888; x_wconf 96'>denn</span>
+      <span class='ocrx_word' id='word_1_134' title='bbox 1346 1825 1601 1888; x_wconf 96'>beides</span>
+      <span class='ocrx_word' id='word_1_135' title='bbox 1625 1825 1938 1888; x_wconf 96'>schadet</span>
+      <span class='ocrx_word' id='word_1_136' title='bbox 1965 1825 2125 1887; x_wconf 95'>ihm.</span>
+      <span class='ocrx_word' id='word_1_137' title='bbox 2153 1824 2371 1888; x_wconf 95'>Wenn</span>
+      <span class='ocrx_word' id='word_1_138' title='bbox 2401 1839 2489 1888; x_wconf 96'>es</span>
+      <span class='ocrx_word' id='word_1_139' title='bbox 2513 1825 2658 1888; x_wconf 96'>sich</span>
+      <span class='ocrx_word' id='word_1_140' title='bbox 2695 1825 2935 1903; x_wconf 96'>jedoch</span>
+      <span class='ocrx_word' id='word_1_141' title='bbox 2983 1825 3103 1888; x_wconf 96'>mit</span>
+     </span>
+     <span class='ocr_line' id='line_1_14' title="bbox 405 1933 3102 2013; baseline 0 -17; x_size 80; x_descenders 17; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_142' title='bbox 405 1935 546 1997; x_wconf 96'>den</span>
+      <span class='ocrx_word' id='word_1_143' title='bbox 588 1933 1024 1997; x_wconf 96'>natürlichen</span>
+      <span class='ocrx_word' id='word_1_144' title='bbox 1060 1934 1676 2013; x_wconf 96'>Schwierigkeiten</span>
+      <span class='ocrx_word' id='word_1_145' title='bbox 1715 1935 1912 1997; x_wconf 96'>einer</span>
+      <span class='ocrx_word' id='word_1_146' title='bbox 1943 1935 2180 1997; x_wconf 96'>selbst</span>
+      <span class='ocrx_word' id='word_1_147' title='bbox 2212 1933 2611 2013; x_wconf 96'>gewählten</span>
+      <span class='ocrx_word' id='word_1_148' title='bbox 2650 1935 2827 1997; x_wconf 93'>oder</span>
+      <span class='ocrx_word' id='word_1_149' title='bbox 2863 1949 3102 1997; x_wconf 92'>unver-</span>
+     </span>
+     <span class='ocr_line' id='line_1_15' title="bbox 409 2041 3096 2122; baseline 0 -18; x_size 80; x_descenders 17; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_150' title='bbox 409 2043 829 2106; x_wconf 91'>meidlichen</span>
+      <span class='ocrx_word' id='word_1_151' title='bbox 857 2042 1179 2121; x_wconf 93'>Aufgabe</span>
+      <span class='ocrx_word' id='word_1_152' title='bbox 1205 2041 1527 2116; x_wconf 91'>abmüht,</span>
+      <span class='ocrx_word' id='word_1_153' title='bbox 1560 2043 1774 2106; x_wconf 96'>bildet</span>
+      <span class='ocrx_word' id='word_1_154' title='bbox 1798 2043 1959 2106; x_wconf 96'>dies</span>
+      <span class='ocrx_word' id='word_1_155' title='bbox 1985 2043 2126 2106; x_wconf 96'>den</span>
+      <span class='ocrx_word' id='word_1_156' title='bbox 2157 2042 2558 2106; x_wconf 96'>Charakter.</span>
+      <span class='ocrx_word' id='word_1_157' title='bbox 2586 2042 2748 2106; x_wconf 96'>Sich</span>
+      <span class='ocrx_word' id='word_1_158' title='bbox 2782 2043 3096 2122; x_wconf 96'>lediglich</span>
+     </span>
+     <span class='ocr_line' id='line_1_16' title="bbox 405 2150 2982 2231; baseline 0 -17; x_size 79; x_descenders 16; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_159' title='bbox 405 2151 642 2214; x_wconf 96'>einem</span>
+      <span class='ocrx_word' id='word_1_160' title='bbox 680 2150 1301 2230; x_wconf 96'>übergeordneten</span>
+      <span class='ocrx_word' id='word_1_161' title='bbox 1333 2152 1591 2230; x_wconf 96'>Zwang</span>
+      <span class='ocrx_word' id='word_1_162' title='bbox 1616 2168 1699 2214; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_163' title='bbox 1735 2152 2043 2231; x_wconf 96'>beugen,</span>
+      <span class='ocrx_word' id='word_1_164' title='bbox 2076 2150 2376 2215; x_wconf 95'>zerstört</span>
+      <span class='ocrx_word' id='word_1_165' title='bbox 2404 2152 2545 2215; x_wconf 95'>den</span>
+      <span class='ocrx_word' id='word_1_166' title='bbox 2580 2151 2982 2215; x_wconf 95'>Charakter.</span>
+     </span>
+     <span class='ocr_line' id='line_1_17' title="bbox 410 2339 3099 2451; baseline 0 -20; x_size 84; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_167' title='bbox 410 2339 487 2393; x_wconf 22'>73</span>
+      <span class='ocrx_word' id='word_1_168' title='bbox 570 2367 818 2432; x_wconf 87'>Diesen</span>
+      <span class='ocrx_word' id='word_1_169' title='bbox 845 2366 1193 2450; x_wconf 96'>wichtigen</span>
+      <span class='ocrx_word' id='word_1_170' title='bbox 1224 2370 1464 2450; x_wconf 96'>Fragen</span>
+      <span class='ocrx_word' id='word_1_171' title='bbox 1494 2367 1743 2431; x_wconf 96'>könnte</span>
+      <span class='ocrx_word' id='word_1_172' title='bbox 1774 2392 1933 2432; x_wconf 93'>man</span>
+      <span class='ocrx_word' id='word_1_173' title='bbox 1962 2368 2055 2431; x_wconf 92'>ım</span>
+      <span class='ocrx_word' id='word_1_174' title='bbox 2086 2367 2410 2432; x_wconf 96'>Hinblick</span>
+      <span class='ocrx_word' id='word_1_175' title='bbox 2439 2367 2562 2432; x_wconf 95'>auf</span>
+      <span class='ocrx_word' id='word_1_176' title='bbox 2576 2392 2808 2432; x_wconf 95'>unsere</span>
+      <span class='ocrx_word' id='word_1_177' title='bbox 2838 2367 3099 2451; x_wconf 96'>heutige</span>
+     </span>
+     <span class='ocr_line' id='line_1_18' title="bbox 402 2474 2196 2560; baseline 0.001 -21; x_size 84; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_178' title='bbox 402 2474 816 2541; x_wconf 96'>Arbeitswelt</span>
+      <span class='ocrx_word' id='word_1_179' title='bbox 851 2476 956 2540; x_wconf 96'>ein</span>
+      <span class='ocrx_word' id='word_1_180' title='bbox 991 2475 1442 2541; x_wconf 96'>bedeutendes</span>
+      <span class='ocrx_word' id='word_1_181' title='bbox 1476 2475 1732 2541; x_wconf 96'>Thema</span>
+      <span class='ocrx_word' id='word_1_182' title='bbox 1765 2475 2196 2560; x_wconf 96'>hinzufügen:</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_4' lang='deu' title="bbox 571 2693 3033 2778">
+     <span class='ocr_line' id='line_1_19' title="bbox 571 2693 3033 2778; baseline 0.001 -20; x_size 85; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_183' title='bbox 571 2697 864 2759; x_wconf 96'>Können</span>
+      <span class='ocrx_word' id='word_1_184' title='bbox 899 2693 1069 2759; x_wconf 96'>auch</span>
+      <span class='ocrx_word' id='word_1_185' title='bbox 1104 2693 1419 2759; x_wconf 93'>Familien</span>
+      <span class='ocrx_word' id='word_1_186' title='bbox 1453 2694 2051 2778; x_wconf 90'>Homeschooling</span>
+      <span class='ocrx_word' id='word_1_187' title='bbox 2082 2694 2441 2772; x_wconf 95'>betreiben,</span>
+      <span class='ocrx_word' id='word_1_188' title='bbox 2477 2695 2546 2759; x_wconf 94'>in</span>
+      <span class='ocrx_word' id='word_1_189' title='bbox 2584 2694 2800 2760; x_wconf 96'>denen</span>
+      <span class='ocrx_word' id='word_1_190' title='bbox 2839 2694 3033 2760; x_wconf 96'>beide</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_5' lang='deu' title="bbox 571 2802 1588 2887">
+     <span class='ocr_line' id='line_1_20' title="bbox 571 2802 1588 2887; baseline 0 -20; x_size 84; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_191' title='bbox 571 2803 948 2868; x_wconf 96'>Elternteile</span>
+      <span class='ocrx_word' id='word_1_192' title='bbox 982 2802 1375 2887; x_wconf 95'>berufstätig</span>
+      <span class='ocrx_word' id='word_1_193' title='bbox 1402 2803 1588 2868; x_wconf 95'>sind?</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_6' lang='deu' title="bbox 402 3020 3101 3969">
+     <span class='ocr_line' id='line_1_21' title="bbox 406 3020 3098 3105; baseline 0 -20; x_size 85; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_194' title='bbox 406 3021 632 3086; x_wconf 89'>Meine</span>
+      <span class='ocrx_word' id='word_1_195' title='bbox 671 3024 830 3086; x_wconf 96'>Frau</span>
+      <span class='ocrx_word' id='word_1_196' title='bbox 868 3020 1010 3086; x_wconf 92'>und</span>
+      <span class='ocrx_word' id='word_1_197' title='bbox 1048 3020 1156 3086; x_wconf 91'>ıch</span>
+      <span class='ocrx_word' id='word_1_198' title='bbox 1195 3020 1342 3086; x_wconf 96'>sind</span>
+      <span class='ocrx_word' id='word_1_199' title='bbox 1381 3020 1574 3086; x_wconf 96'>beide</span>
+      <span class='ocrx_word' id='word_1_200' title='bbox 1611 3020 2021 3105; x_wconf 96'>berufstätig,</span>
+      <span class='ocrx_word' id='word_1_201' title='bbox 2060 3020 2201 3086; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_202' title='bbox 2241 3020 2562 3086; x_wconf 96'>dennoch</span>
+      <span class='ocrx_word' id='word_1_203' title='bbox 2599 3021 2821 3087; x_wconf 96'>haben</span>
+      <span class='ocrx_word' id='word_1_204' title='bbox 2856 3022 2970 3086; x_wconf 96'>wir</span>
+      <span class='ocrx_word' id='word_1_205' title='bbox 3005 3022 3098 3086; x_wconf 88'>im</span>
+     </span>
+     <span class='ocr_line' id='line_1_22' title="bbox 406 3129 3096 3214; baseline 0 -20; x_size 86; x_descenders 20; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_206' title='bbox 406 3129 583 3194; x_wconf 95'>Lauf</span>
+      <span class='ocrx_word' id='word_1_207' title='bbox 613 3129 729 3195; x_wconf 95'>der</span>
+      <span class='ocrx_word' id='word_1_208' title='bbox 759 3129 953 3214; x_wconf 96'>Jahre</span>
+      <span class='ocrx_word' id='word_1_209' title='bbox 997 3129 1606 3213; x_wconf 96'>herausgefunden,</span>
+      <span class='ocrx_word' id='word_1_210' title='bbox 1653 3129 1801 3195; x_wconf 96'>dass</span>
+      <span class='ocrx_word' id='word_1_211' title='bbox 1848 3129 1990 3195; x_wconf 92'>sich</span>
+      <span class='ocrx_word' id='word_1_212' title='bbox 2034 3155 2271 3195; x_wconf 96'>unsere</span>
+      <span class='ocrx_word' id='word_1_213' title='bbox 2312 3129 2805 3195; x_wconf 95'>Arbeitszeiten</span>
+      <span class='ocrx_word' id='word_1_214' title='bbox 2851 3155 2935 3195; x_wconf 96'>an</span>
+      <span class='ocrx_word' id='word_1_215' title='bbox 2981 3130 3096 3195; x_wconf 96'>das</span>
+     </span>
+     <span class='ocr_line' id='line_1_23' title="bbox 406 3237 3100 3322; baseline 0 -20; x_size 84; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_216' title='bbox 406 3237 994 3321; x_wconf 91'>Homeschooling</span>
+      <span class='ocrx_word' id='word_1_217' title='bbox 1032 3263 1358 3322; x_wconf 96'>anpassen</span>
+      <span class='ocrx_word' id='word_1_218' title='bbox 1396 3238 1629 3303; x_wconf 96'>lassen.</span>
+      <span class='ocrx_word' id='word_1_219' title='bbox 1671 3239 1775 3303; x_wconf 96'>Bis</span>
+      <span class='ocrx_word' id='word_1_220' title='bbox 1812 3263 1933 3303; x_wconf 96'>vor</span>
+      <span class='ocrx_word' id='word_1_221' title='bbox 1969 3238 2244 3303; x_wconf 96'>kurzem</span>
+      <span class='ocrx_word' id='word_1_222' title='bbox 2284 3239 2593 3304; x_wconf 96'>arbeitete</span>
+      <span class='ocrx_word' id='word_1_223' title='bbox 2631 3238 2740 3303; x_wconf 93'>ich</span>
+      <span class='ocrx_word' id='word_1_224' title='bbox 2779 3238 3100 3304; x_wconf 92'>üblicher-</span>
+     </span>
+     <span class='ocr_line' id='line_1_24' title="bbox 402 3345 3101 3428; baseline 0 -20; x_size 83; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_225' title='bbox 402 3346 589 3409; x_wconf 96'>weise</span>
+      <span class='ocrx_word' id='word_1_226' title='bbox 621 3370 759 3409; x_wconf 96'>von</span>
+      <span class='ocrx_word' id='word_1_227' title='bbox 795 3351 831 3409; x_wconf 96'>9</span>
+      <span class='ocrx_word' id='word_1_228' title='bbox 868 3345 1014 3410; x_wconf 96' lang='eng'>Uhr</span>
+      <span class='ocrx_word' id='word_1_229' title='bbox 1046 3346 1145 3409; x_wconf 96'>bis</span>
+      <span class='ocrx_word' id='word_1_230' title='bbox 1189 3350 1258 3408; x_wconf 96' lang='eng'>17</span>
+      <span class='ocrx_word' id='word_1_231' title='bbox 1294 3345 1440 3410; x_wconf 96'>Uhr</span>
+      <span class='ocrx_word' id='word_1_232' title='bbox 1474 3346 1804 3409; x_wconf 96'>entweder</span>
+      <span class='ocrx_word' id='word_1_233' title='bbox 1835 3347 1929 3408; x_wconf 91' lang='eng'>im</span>
+      <span class='ocrx_word' id='word_1_234' title='bbox 1964 3349 2141 3409; x_wconf 96'>Büro</span>
+      <span class='ocrx_word' id='word_1_235' title='bbox 2178 3346 2342 3409; x_wconf 96'>oder</span>
+      <span class='ocrx_word' id='word_1_236' title='bbox 2372 3370 2456 3409; x_wconf 96' lang='eng'>zu</span>
+      <span class='ocrx_word' id='word_1_237' title='bbox 2493 3349 2738 3422; x_wconf 96'>Hause,</span>
+      <span class='ocrx_word' id='word_1_238' title='bbox 2774 3346 2917 3410; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_239' title='bbox 2952 3349 3101 3428; x_wconf 96'>Day</span>
+     </span>
+     <span class='ocr_line' id='line_1_25' title="bbox 406 3452 3096 3537; baseline 0 -20; x_size 84; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_240' title='bbox 406 3452 721 3517; x_wconf 96'>arbeitete</span>
+      <span class='ocrx_word' id='word_1_241' title='bbox 770 3478 854 3518; x_wconf 95'>an</span>
+      <span class='ocrx_word' id='word_1_242' title='bbox 903 3452 1034 3517; x_wconf 92'>den</span>
+      <span class='ocrx_word' id='word_1_243' title='bbox 1083 3452 1614 3536; x_wconf 91'>Nachmittagen</span>
+      <span class='ocrx_word' id='word_1_244' title='bbox 1661 3452 1804 3518; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_245' title='bbox 1849 3452 2209 3530; x_wconf 95'>Abenden;</span>
+      <span class='ocrx_word' id='word_1_246' title='bbox 2260 3453 2439 3518; x_wconf 96'>diese</span>
+      <span class='ocrx_word' id='word_1_247' title='bbox 2489 3453 2829 3537; x_wconf 95'>Regelung</span>
+      <span class='ocrx_word' id='word_1_248' title='bbox 2876 3470 3096 3537; x_wconf 96'>passte</span>
+     </span>
+     <span class='ocr_line' id='line_1_26' title="bbox 406 3561 3096 3644; baseline 0 -19; x_size 84; x_descenders 19; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_249' title='bbox 406 3561 661 3625; x_wconf 96'>sowohl</span>
+      <span class='ocrx_word' id='word_1_250' title='bbox 698 3561 802 3626; x_wconf 96'>für</span>
+      <span class='ocrx_word' id='word_1_251' title='bbox 837 3564 1014 3644; x_wconf 96'>Days</span>
+      <span class='ocrx_word' id='word_1_252' title='bbox 1049 3561 1281 3626; x_wconf 96'>Arbeit</span>
+      <span class='ocrx_word' id='word_1_253' title='bbox 1318 3561 1406 3626; x_wconf 93'>als</span>
+      <span class='ocrx_word' id='word_1_254' title='bbox 1445 3561 1906 3626; x_wconf 90'>Beleuchterin</span>
+      <span class='ocrx_word' id='word_1_255' title='bbox 1946 3586 2053 3626; x_wconf 95'>am</span>
+      <span class='ocrx_word' id='word_1_256' title='bbox 2088 3561 2367 3626; x_wconf 96'>Theater</span>
+      <span class='ocrx_word' id='word_1_257' title='bbox 2403 3561 2491 3627; x_wconf 96'>als</span>
+      <span class='ocrx_word' id='word_1_258' title='bbox 2531 3561 2701 3626; x_wconf 96'>auch</span>
+      <span class='ocrx_word' id='word_1_259' title='bbox 2739 3562 2843 3626; x_wconf 96'>für</span>
+      <span class='ocrx_word' id='word_1_260' title='bbox 2878 3562 3096 3626; x_wconf 96'>meine</span>
+     </span>
+     <span class='ocr_line' id='line_1_27' title="bbox 406 3668 3096 3752; baseline 0 -19; x_size 83; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_261' title='bbox 406 3668 685 3751; x_wconf 96'>tägliche</span>
+      <span class='ocrx_word' id='word_1_262' title='bbox 716 3669 1129 3733; x_wconf 85'>Arbeitszeit.</span>
+      <span class='ocrx_word' id='word_1_263' title='bbox 1154 3672 1325 3752; x_wconf 95'>Jetzt</span>
+      <span class='ocrx_word' id='word_1_264' title='bbox 1359 3669 1792 3733; x_wconf 96'>unterrichtet</span>
+      <span class='ocrx_word' id='word_1_265' title='bbox 1827 3672 1976 3751; x_wconf 96'>Day</span>
+      <span class='ocrx_word' id='word_1_266' title='bbox 2006 3669 2313 3752; x_wconf 93'>tagsüber</span>
+      <span class='ocrx_word' id='word_1_267' title='bbox 2344 3670 2412 3733; x_wconf 91'>ın</span>
+      <span class='ocrx_word' id='word_1_268' title='bbox 2448 3670 2625 3733; x_wconf 96'>einer</span>
+      <span class='ocrx_word' id='word_1_269' title='bbox 2657 3669 3096 3734; x_wconf 96'>öffentlichen</span>
+     </span>
+     <span class='ocr_line' id='line_1_28' title="bbox 406 3776 3096 3861; baseline 0 -20; x_size 85; x_descenders 20; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_270' title='bbox 406 3776 664 3853; x_wconf 96'>Schule,</span>
+      <span class='ocrx_word' id='word_1_271' title='bbox 696 3776 1006 3841; x_wconf 96'>während</span>
+      <span class='ocrx_word' id='word_1_272' title='bbox 1041 3776 1149 3841; x_wconf 93'>ich</span>
+      <span class='ocrx_word' id='word_1_273' title='bbox 1181 3801 1264 3841; x_wconf 96'>zu</span>
+      <span class='ocrx_word' id='word_1_274' title='bbox 1299 3780 1524 3841; x_wconf 96'>Hause</span>
+      <span class='ocrx_word' id='word_1_275' title='bbox 1559 3776 1800 3841; x_wconf 96'>arbeite</span>
+      <span class='ocrx_word' id='word_1_276' title='bbox 1833 3777 1975 3842; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_277' title='bbox 2010 3778 2204 3841; x_wconf 96'>einen</span>
+      <span class='ocrx_word' id='word_1_278' title='bbox 2237 3777 2562 3861; x_wconf 96'>größeren</span>
+      <span class='ocrx_word' id='word_1_279' title='bbox 2592 3777 2815 3841; x_wconf 96'>Anteil</span>
+      <span class='ocrx_word' id='word_1_280' title='bbox 2848 3802 2931 3842; x_wconf 96'>an</span>
+      <span class='ocrx_word' id='word_1_281' title='bbox 2966 3776 3096 3841; x_wconf 96'>den</span>
+     </span>
+     <span class='ocr_line' id='line_1_29' title="bbox 407 3884 2761 3969; baseline 0 -20; x_size 85; x_descenders 20; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_282' title='bbox 407 3884 874 3950; x_wconf 92'>Fahrdiensten</span>
+      <span class='ocrx_word' id='word_1_283' title='bbox 908 3884 1050 3950; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_284' title='bbox 1085 3884 1641 3969; x_wconf 95'>Hilfestellungen</span>
+      <span class='ocrx_word' id='word_1_285' title='bbox 1675 3885 1778 3950; x_wconf 96'>für</span>
+      <span class='ocrx_word' id='word_1_286' title='bbox 1811 3884 1915 3950; x_wconf 95'>die</span>
+      <span class='ocrx_word' id='word_1_287' title='bbox 1950 3885 2295 3950; x_wconf 96'>Mädchen</span>
+      <span class='ocrx_word' id='word_1_288' title='bbox 2328 3885 2761 3950; x_wconf 96'>übernehme.</span>
+     </span>
+    </p>
+
+    <p class='ocr_par' id='par_1_7' lang='deu' title="bbox 406 3993 3099 4815">
+     <span class='ocr_line' id='line_1_30' title="bbox 568 3993 3098 4076; baseline 0 -19; x_size 83; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_289' title='bbox 568 3993 681 4057; x_wconf 96'>Als</span>
+      <span class='ocrx_word' id='word_1_290' title='bbox 718 4018 950 4058; x_wconf 96'>unsere</span>
+      <span class='ocrx_word' id='word_1_291' title='bbox 987 3993 1240 4058; x_wconf 96'>Kinder</span>
+      <span class='ocrx_word' id='word_1_292' title='bbox 1273 3993 1457 4058; x_wconf 96' lang='eng'>noch</span>
+      <span class='ocrx_word' id='word_1_293' title='bbox 1494 3993 1641 4057; x_wconf 96' lang='eng'>sehr</span>
+      <span class='ocrx_word' id='word_1_294' title='bbox 1675 3993 1849 4057; x_wconf 95'>klein</span>
+      <span class='ocrx_word' id='word_1_295' title='bbox 1882 4018 2097 4058; x_wconf 96' lang='eng'>waren</span>
+      <span class='ocrx_word' id='word_1_296' title='bbox 2132 3993 2274 4058; x_wconf 96'>und</span>
+      <span class='ocrx_word' id='word_1_297' title='bbox 2310 3996 2460 4076; x_wconf 96'>Day</span>
+      <span class='ocrx_word' id='word_1_298' title='bbox 2492 3993 2633 4058; x_wconf 96' lang='eng'>und</span>
+      <span class='ocrx_word' id='word_1_299' title='bbox 2669 3993 2778 4057; x_wconf 93' lang='eng'>ich</span>
+      <span class='ocrx_word' id='word_1_300' title='bbox 2814 3994 3098 4076; x_wconf 92' lang='eng'>gemein-</span>
+     </span>
+     <span class='ocr_line' id='line_1_31' title="bbox 407 4100 3096 4177; baseline -0 -12; x_size 77; x_descenders 12; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_301' title='bbox 407 4126 546 4165; x_wconf 96'>sam</span>
+      <span class='ocrx_word' id='word_1_302' title='bbox 582 4100 689 4165; x_wconf 96'>bei</span>
+      <span class='ocrx_word' id='word_1_303' title='bbox 726 4100 893 4166; x_wconf 96'>Holt</span>
+      <span class='ocrx_word' id='word_1_304' title='bbox 926 4102 1303 4165; x_wconf 96'>Associates</span>
+      <span class='ocrx_word' id='word_1_305' title='bbox 1340 4100 1720 4177; x_wconf 95'>arbeiteten,</span>
+      <span class='ocrx_word' id='word_1_306' title='bbox 1754 4100 2185 4165; x_wconf 96'>verbrachten</span>
+      <span class='ocrx_word' id='word_1_307' title='bbox 2223 4100 2327 4165; x_wconf 96'>die</span>
+      <span class='ocrx_word' id='word_1_308' title='bbox 2364 4100 2617 4165; x_wconf 96'>Kinder</span>
+      <span class='ocrx_word' id='word_1_309' title='bbox 2648 4101 2774 4165; x_wconf 96' lang='eng'>viel</span>
+      <span class='ocrx_word' id='word_1_310' title='bbox 2809 4102 2953 4165; x_wconf 94' lang='eng'>Zeit</span>
+      <span class='ocrx_word' id='word_1_311' title='bbox 2990 4100 3096 4165; x_wconf 91'>bei</span>
+     </span>
+     <span class='ocr_line' id='line_1_32' title="bbox 406 4207 3096 4285; baseline -0 -12; x_size 76; x_descenders 12; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_312' title='bbox 406 4233 530 4273; x_wconf 95' lang='eng'>uns</span>
+      <span class='ocrx_word' id='word_1_313' title='bbox 561 4209 654 4272; x_wconf 91'>ım</span>
+      <span class='ocrx_word' id='word_1_314' title='bbox 684 4211 882 4285; x_wconf 96'>Büro,</span>
+      <span class='ocrx_word' id='word_1_315' title='bbox 910 4233 1031 4273; x_wconf 96'>vor</span>
+      <span class='ocrx_word' id='word_1_316' title='bbox 1059 4208 1273 4285; x_wconf 96'>allem,</span>
+      <span class='ocrx_word' id='word_1_317' title='bbox 1302 4233 1496 4272; x_wconf 96'>wenn</span>
+      <span class='ocrx_word' id='word_1_318' title='bbox 1527 4207 1697 4273; x_wconf 96'>auch</span>
+      <span class='ocrx_word' id='word_1_319' title='bbox 1728 4208 1965 4273; x_wconf 96'>andere</span>
+      <span class='ocrx_word' id='word_1_320' title='bbox 1996 4208 2249 4273; x_wconf 96'>Kinder</span>
+      <span class='ocrx_word' id='word_1_321' title='bbox 2277 4208 2431 4273; x_wconf 96'>dort</span>
+      <span class='ocrx_word' id='word_1_322' title='bbox 2458 4233 2692 4285; x_wconf 96' lang='eng'>waren,</span>
+      <span class='ocrx_word' id='word_1_323' title='bbox 2723 4209 2846 4273; x_wconf 95' lang='eng'>mit</span>
+      <span class='ocrx_word' id='word_1_324' title='bbox 2878 4207 3096 4273; x_wconf 96'>denen</span>
+     </span>
+     <span class='ocr_line' id='line_1_33' title="bbox 408 4316 3095 4400; baseline 0 -19; x_size 85; x_descenders 20; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_325' title='bbox 408 4317 495 4381; x_wconf 95' lang='eng'>sie</span>
+      <span class='ocrx_word' id='word_1_326' title='bbox 538 4316 788 4400; x_wconf 95'>spielen</span>
+      <span class='ocrx_word' id='word_1_327' title='bbox 830 4316 1153 4381; x_wconf 96'>konnten.</span>
+      <span class='ocrx_word' id='word_1_328' title='bbox 1194 4316 1308 4381; x_wconf 96'>Als</span>
+      <span class='ocrx_word' id='word_1_329' title='bbox 1352 4316 1716 4381; x_wconf 96'>Kleinkind</span>
+      <span class='ocrx_word' id='word_1_330' title='bbox 1757 4316 1953 4381; x_wconf 96'>liebte</span>
+      <span class='ocrx_word' id='word_1_331' title='bbox 1995 4341 2228 4381; x_wconf 96' lang='eng'>unsere</span>
+      <span class='ocrx_word' id='word_1_332' title='bbox 2270 4316 2468 4381; x_wconf 93' lang='eng'>heute</span>
+      <span class='ocrx_word' id='word_1_333' title='bbox 2512 4316 3095 4399; x_wconf 90'>sechzehnjährige</span>
+     </span>
+     <span class='ocr_line' id='line_1_34' title="bbox 408 4423 3099 4489; baseline -0 -1; x_size 83.318489; x_descenders 18.318489; x_ascenders 26">
+      <span class='ocrx_word' id='word_1_334' title='bbox 408 4423 627 4489; x_wconf 95'>älteste</span>
+      <span class='ocrx_word' id='word_1_335' title='bbox 655 4423 937 4489; x_wconf 96'>Tochter</span>
+      <span class='ocrx_word' id='word_1_336' title='bbox 964 4427 1216 4489; x_wconf 95' lang='eng'>Lauren</span>
+      <span class='ocrx_word' id='word_1_337' title='bbox 1246 4423 1359 4488; x_wconf 95'>das</span>
+      <span class='ocrx_word' id='word_1_338' title='bbox 1390 4426 1587 4489; x_wconf 96'>Büro.</span>
+      <span class='ocrx_word' id='word_1_339' title='bbox 1620 4423 1813 4489; x_wconf 93'>Nach</span>
+      <span class='ocrx_word' id='word_1_340' title='bbox 1844 4427 2117 4488; x_wconf 90'>»Mom«</span>
+      <span class='ocrx_word' id='word_1_341' title='bbox 2148 4423 2289 4488; x_wconf 93' lang='eng'>und</span>
+      <span class='ocrx_word' id='word_1_342' title='bbox 2320 4423 2544 4488; x_wconf 89'>»Dad«</span>
+      <span class='ocrx_word' id='word_1_343' title='bbox 2573 4449 2701 4488; x_wconf 93' lang='eng'>war</span>
+      <span class='ocrx_word' id='word_1_344' title='bbox 2729 4423 2966 4488; x_wconf 89' lang='eng'>»Mail«</span>
+      <span class='ocrx_word' id='word_1_345' title='bbox 2998 4423 3099 4487; x_wconf 79' lang='eng'>ihr</span>
+     </span>
+     <span class='ocr_line' id='line_1_35' title="bbox 408 4531 3098 4613; baseline -0.001 -17; x_size 83; x_descenders 19; x_ascenders 25">
+      <span class='ocrx_word' id='word_1_346' title='bbox 408 4532 710 4597; x_wconf 96'>nächstes</span>
+      <span class='ocrx_word' id='word_1_347' title='bbox 747 4535 957 4608; x_wconf 96'>Wort,</span>
+      <span class='ocrx_word' id='word_1_348' title='bbox 996 4557 1124 4596; x_wconf 96'>was</span>
+      <span class='ocrx_word' id='word_1_349' title='bbox 1166 4531 1352 4596; x_wconf 96'>nicht</span>
+      <span class='ocrx_word' id='word_1_350' title='bbox 1393 4531 1798 4607; x_wconf 96'>überrascht,</span>
+      <span class='ocrx_word' id='word_1_351' title='bbox 1838 4531 1981 4596; x_wconf 86'>weil</span>
+      <span class='ocrx_word' id='word_1_352' title='bbox 2018 4532 2132 4595; x_wconf 95'>wir</span>
+      <span class='ocrx_word' id='word_1_353' title='bbox 2170 4531 2277 4595; x_wconf 96'>bei</span>
+      <span class='ocrx_word' id='word_1_354' title='bbox 2320 4531 2434 4595; x_wconf 96'>der</span>
+      <span class='ocrx_word' id='word_1_355' title='bbox 2469 4531 2700 4595; x_wconf 95'>Arbeit</span>
+      <span class='ocrx_word' id='word_1_356' title='bbox 2742 4531 2841 4594; x_wconf 96'>oft</span>
+      <span class='ocrx_word' id='word_1_357' title='bbox 2883 4555 3098 4613; x_wconf 96'>genug</span>
+     </span>
+     <span class='ocr_line' id='line_1_36' title="bbox 410 4751 514 4815; baseline -0.01 0; x_size 84.761574; x_descenders 18.972221; x_ascenders 25.39756">
+      <span class='ocrx_word' id='word_1_358' title='bbox 410 4751 514 4815; x_wconf 95'>90</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>

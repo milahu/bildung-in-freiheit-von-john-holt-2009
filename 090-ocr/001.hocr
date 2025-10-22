@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.1' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "../070-deskew/001.tiff"; bbox 0 0 3465 5180; ppageno 0; scan_res 600 600'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 835 1184 2746 1702">
+    <p class='ocr_par' id='par_1_1' lang='deu' title="bbox 835 1184 2746 1702">
+     <span class='ocr_line' id='line_1_1' title="bbox 1230 1184 2342 1264; baseline 0.001 -17; x_size 80; x_descenders 16; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_1' title='bbox 1230 1186 1413 1248; x_wconf 96'>John</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 1451 1185 1606 1248; x_wconf 93'>Holt</span>
+      <span class='ocrx_word' id='word_1_3' title='bbox 1635 1184 1692 1248; x_wconf 93'>&amp;</span>
+      <span class='ocrx_word' id='word_1_4' title='bbox 1727 1185 1996 1249; x_wconf 93'>Patrick</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 2030 1185 2342 1264; x_wconf 92'>Farenga</span>
+     </span>
+     <span class='ocr_line' id='line_1_2' title="bbox 1434 1404 2153 1483; baseline 0.001 -17; x_size 79; x_descenders 17; x_ascenders 15">
+      <span class='ocrx_word' id='word_1_6' title='bbox 1434 1404 1733 1483; x_wconf 95'>Bildung</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 1762 1404 1823 1465; x_wconf 95'>in</span>
+      <span class='ocrx_word' id='word_1_8' title='bbox 1861 1404 2153 1467; x_wconf 96'>Freiheit</span>
+     </span>
+     <span class='ocr_line' id='line_1_3' title="bbox 835 1622 2746 1702; baseline -0.001 -16; x_size 80; x_descenders 17; x_ascenders 16">
+      <span class='ocrx_word' id='word_1_9' title='bbox 835 1623 982 1686; x_wconf 93'>Das</span>
+      <span class='ocrx_word' id='word_1_10' title='bbox 1009 1623 1608 1686; x_wconf 90'>John-Holt-Buch</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 1643 1638 1803 1686; x_wconf 96'>zum</span>
+      <span class='ocrx_word' id='word_1_12' title='bbox 1838 1622 2443 1702; x_wconf 96'>eigenständigen</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 2482 1623 2746 1686; x_wconf 96'>Lernen</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>
