@@ -394,7 +394,7 @@
      </span>
      <span class='ocr_line' id='line_1_32' title="bbox 395 3913 3086 3980; baseline 0 -2; x_size 84.269066; x_descenders 19.269068; x_ascenders 25">
       <span class='ocrx_word' id='word_1_289' title='bbox 395 3915 706 3979; x_wconf 96'>Zuhause</span>
-      <span class='ocrx_word' id='word_1_290' title='bbox 748 3915 817 3979; x_wconf 79' lang='deu'>ın</span>
+      <span class='ocrx_word' id='word_1_290' title='bbox 748 3915 817 3979; x_wconf 79' lang='deu'>in</span>
       <span class='ocrx_word' id='word_1_291' title='bbox 858 3914 1150 3980; x_wconf 96' lang='deu'>Schulen</span>
       <span class='ocrx_word' id='word_1_292' title='bbox 1190 3939 1274 3979; x_wconf 96' lang='deu'>zu</span>
       <span class='ocrx_word' id='word_1_293' title='bbox 1312 3914 1737 3979; x_wconf 93' lang='deu'>verwandeln</span>
@@ -461,7 +461,7 @@
       <span class='ocrx_word' id='word_1_341' title='bbox 2471 4454 3085 4538; x_wconf 92'>Homeschoolings</span>
      </span>
      <span class='ocr_line' id='line_1_38' title="bbox 396 4561 3088 4646; baseline 0.001 -21; x_size 85; x_descenders 20; x_ascenders 26">
-      <span class='ocrx_word' id='word_1_342' title='bbox 396 4562 489 4625; x_wconf 91'>ım</span>
+      <span class='ocrx_word' id='word_1_342' title='bbox 396 4562 489 4625; x_wconf 91'>im</span>
       <span class='ocrx_word' id='word_1_343' title='bbox 519 4561 841 4626; x_wconf 96'>nächsten</span>
       <span class='ocrx_word' id='word_1_344' title='bbox 859 4561 1307 4645; x_wconf 96'>Jahrhundert</span>
       <span class='ocrx_word' id='word_1_345' title='bbox 1333 4561 1492 4626; x_wconf 96'>wird</span>

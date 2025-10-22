@@ -27,7 +27,7 @@
      </span>
      <span class='ocr_line' id='line_1_2' title="bbox 389 486 2719 571; baseline 0.001 -20; x_size 85; x_descenders 19; x_ascenders 26">
       <span class='ocrx_word' id='word_1_12' title='bbox 389 512 502 552; x_wconf 92'>ren</span>
-      <span class='ocrx_word' id='word_1_13' title='bbox 536 488 605 551; x_wconf 92'>ın</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 536 488 605 551; x_wconf 92'>in</span>
       <span class='ocrx_word' id='word_1_14' title='bbox 640 488 860 552; x_wconf 96'>einem</span>
       <span class='ocrx_word' id='word_1_15' title='bbox 895 486 1338 571; x_wconf 96'>abgelegenen</span>
       <span class='ocrx_word' id='word_1_16' title='bbox 1373 491 1764 571; x_wconf 96'>Lagerraum</span>
@@ -74,7 +74,7 @@
       <span class='ocrx_word' id='word_1_48' title='bbox 1667 840 1795 880; x_wconf 96' lang='deu'>war</span>
       <span class='ocrx_word' id='word_1_49' title='bbox 1834 814 2051 880; x_wconf 96' lang='deu'>erfüllt</span>
       <span class='ocrx_word' id='word_1_50' title='bbox 2089 840 2226 880; x_wconf 93'>von</span>
-      <span class='ocrx_word' id='word_1_51' title='bbox 2267 814 2478 880; x_wconf 85' lang='deu'>ıhrem</span>
+      <span class='ocrx_word' id='word_1_51' title='bbox 2267 814 2478 880; x_wconf 85' lang='deu'>ihrem</span>
       <span class='ocrx_word' id='word_1_52' title='bbox 2519 816 3090 900; x_wconf 85'>Stimmengewirr,</span>
      </span>
      <span class='ocr_line' id='line_1_6' title="bbox 387 923 3090 1009; baseline 0.001 -21; x_size 86; x_descenders 20; x_ascenders 26">
@@ -243,7 +243,7 @@
       <span class='ocrx_word' id='word_1_188' title='bbox 640 2234 1232 2300; x_wconf 92' lang='deu'>Terminkonflikte</span>
       <span class='ocrx_word' id='word_1_189' title='bbox 1269 2234 1533 2312; x_wconf 96' lang='deu'>kamen,</span>
       <span class='ocrx_word' id='word_1_190' title='bbox 1568 2235 1711 2300; x_wconf 92' lang='deu'>weil</span>
-      <span class='ocrx_word' id='word_1_191' title='bbox 1747 2236 1834 2300; x_wconf 90' lang='deu'>sıe</span>
+      <span class='ocrx_word' id='word_1_191' title='bbox 1747 2236 1834 2300; x_wconf 90' lang='deu'>sie</span>
       <span class='ocrx_word' id='word_1_192' title='bbox 1869 2235 2181 2300; x_wconf 96' lang='deu'>während</span>
       <span class='ocrx_word' id='word_1_193' title='bbox 2219 2235 2333 2300; x_wconf 96' lang='deu'>der</span>
       <span class='ocrx_word' id='word_1_194' title='bbox 2367 2237 2765 2301; x_wconf 96' lang='deu'>Bürozeiten</span>
@@ -257,7 +257,7 @@
       <span class='ocrx_word' id='word_1_200' title='bbox 938 2347 1195 2409; x_wconf 96' lang='deu'>Kursen</span>
       <span class='ocrx_word' id='word_1_201' title='bbox 1228 2343 1369 2410; x_wconf 96' lang='deu'>und</span>
       <span class='ocrx_word' id='word_1_202' title='bbox 1397 2344 1991 2428; x_wconf 93' lang='deu'>Versammlungen</span>
-      <span class='ocrx_word' id='word_1_203' title='bbox 2024 2345 2093 2409; x_wconf 90' lang='deu'>ın</span>
+      <span class='ocrx_word' id='word_1_203' title='bbox 2024 2345 2093 2409; x_wconf 90' lang='deu'>in</span>
       <span class='ocrx_word' id='word_1_204' title='bbox 2127 2344 2240 2410; x_wconf 96' lang='deu'>der</span>
       <span class='ocrx_word' id='word_1_205' title='bbox 2270 2370 2526 2429; x_wconf 96' lang='deu'>ganzen</span>
       <span class='ocrx_word' id='word_1_206' title='bbox 2560 2344 2744 2410; x_wconf 93' lang='deu'>Stadt</span>

@@ -123,7 +123,7 @@
       <span class='ocrx_word' id='word_1_83' title='bbox 527 1586 602 1647; x_wconf 96'>In</span>
       <span class='ocrx_word' id='word_1_84' title='bbox 645 1582 776 1648; x_wconf 96'>den</span>
       <span class='ocrx_word' id='word_1_85' title='bbox 815 1607 1272 1667; x_wconf 93'>vergangenen</span>
-      <span class='ocrx_word' id='word_1_86' title='bbox 1312 1583 1605 1667; x_wconf 92'>zwanzıg</span>
+      <span class='ocrx_word' id='word_1_86' title='bbox 1312 1583 1605 1667; x_wconf 92'>zwanzig</span>
       <span class='ocrx_word' id='word_1_87' title='bbox 1634 1582 1876 1667; x_wconf 96'>Jahren</span>
       <span class='ocrx_word' id='word_1_88' title='bbox 1918 1582 2032 1648; x_wconf 95'>hat</span>
       <span class='ocrx_word' id='word_1_89' title='bbox 2074 1582 2214 1648; x_wconf 94'>sich</span>
@@ -166,7 +166,7 @@
      </span>
      <span class='ocr_line' id='line_1_16' title="bbox 362 2019 3059 2104; baseline 0.001 -20; x_size 86; x_descenders 20; x_ascenders 26">
       <span class='ocrx_word' id='word_1_120' title='bbox 362 2019 704 2104; x_wconf 93'>derungen</span>
-      <span class='ocrx_word' id='word_1_121' title='bbox 746 2020 815 2084; x_wconf 93'>ın</span>
+      <span class='ocrx_word' id='word_1_121' title='bbox 746 2020 815 2084; x_wconf 93'>in</span>
       <span class='ocrx_word' id='word_1_122' title='bbox 855 2019 1068 2085; x_wconf 89'>ihrem</span>
       <span class='ocrx_word' id='word_1_123' title='bbox 1111 2019 1331 2085; x_wconf 96'>Leben</span>
       <span class='ocrx_word' id='word_1_124' title='bbox 1371 2045 1455 2085; x_wconf 92'>zu</span>
@@ -355,7 +355,7 @@
      </span>
      <span class='ocr_line' id='line_1_31' title="bbox 363 3649 3052 3733; baseline 0 -19; x_size 84; x_descenders 19; x_ascenders 26">
       <span class='ocrx_word' id='word_1_267' title='bbox 363 3674 522 3714; x_wconf 90'>man</span>
-      <span class='ocrx_word' id='word_1_268' title='bbox 568 3650 638 3714; x_wconf 92' lang='deu'>ın</span>
+      <span class='ocrx_word' id='word_1_268' title='bbox 568 3650 638 3714; x_wconf 92' lang='deu'>in</span>
       <span class='ocrx_word' id='word_1_269' title='bbox 682 3649 1260 3714; x_wconf 46'>Zwelerschritten</span>
       <span class='ocrx_word' id='word_1_270' title='bbox 1305 3649 1405 3714; x_wconf 93'>bis</span>
       <span class='ocrx_word' id='word_1_271' title='bbox 1451 3651 1748 3733; x_wconf 92'>zwanzig</span>

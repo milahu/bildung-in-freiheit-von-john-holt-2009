@@ -21,7 +21,7 @@
       <span class='ocrx_word' id='word_1_6' title='bbox 1863 436 2073 499; x_wconf 96'>Kurse</span>
       <span class='ocrx_word' id='word_1_7' title='bbox 2108 431 2251 499; x_wconf 96'>und</span>
       <span class='ocrx_word' id='word_1_8' title='bbox 2282 431 2639 518; x_wconf 93'>Angebote</span>
-      <span class='ocrx_word' id='word_1_9' title='bbox 2674 432 2743 497; x_wconf 90'>ın</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 2674 432 2743 497; x_wconf 90'>in</span>
       <span class='ocrx_word' id='word_1_10' title='bbox 2778 434 3090 510; x_wconf 96'>Museen,</span>
      </span>
      <span class='ocr_line' id='line_1_2' title="bbox 390 543 3088 631; baseline -0.002 -17; x_size 86; x_descenders 19; x_ascenders 27">
@@ -153,7 +153,7 @@
       <span class='ocrx_word' id='word_1_111' title='bbox 1533 1748 1675 1814; x_wconf 96'>und</span>
       <span class='ocrx_word' id='word_1_112' title='bbox 1709 1748 1957 1826; x_wconf 96'>lernen,</span>
       <span class='ocrx_word' id='word_1_113' title='bbox 1989 1773 2117 1814; x_wconf 93'>was</span>
-      <span class='ocrx_word' id='word_1_114' title='bbox 2153 1749 2240 1813; x_wconf 92'>sıe</span>
+      <span class='ocrx_word' id='word_1_114' title='bbox 2153 1749 2240 1813; x_wconf 92'>sie</span>
       <span class='ocrx_word' id='word_1_115' title='bbox 2273 1747 2613 1814; x_wconf 96'>brauchen</span>
       <span class='ocrx_word' id='word_1_116' title='bbox 2645 1747 2788 1813; x_wconf 93'>und</span>
       <span class='ocrx_word' id='word_1_117' title='bbox 2822 1747 3092 1814; x_wconf 92'>aufneh-</span>
@@ -348,11 +348,11 @@
       <span class='ocrx_word' id='word_1_271' title='bbox 634 3514 718 3555; x_wconf 96' lang='deu'>zu</span>
       <span class='ocrx_word' id='word_1_272' title='bbox 752 3490 1004 3566; x_wconf 96' lang='deu'>lernen,</span>
       <span class='ocrx_word' id='word_1_273' title='bbox 1035 3515 1164 3555; x_wconf 92' lang='deu'>was</span>
-      <span class='ocrx_word' id='word_1_274' title='bbox 1199 3491 1288 3555; x_wconf 88' lang='deu'>sıe</span>
+      <span class='ocrx_word' id='word_1_274' title='bbox 1199 3491 1288 3555; x_wconf 88' lang='deu'>sie</span>
       <span class='ocrx_word' id='word_1_275' title='bbox 1320 3490 1687 3567; x_wconf 95' lang='deu'>brauchen,</span>
       <span class='ocrx_word' id='word_1_276' title='bbox 1721 3515 1840 3555; x_wconf 93' lang='deu'>um</span>
-      <span class='ocrx_word' id='word_1_277' title='bbox 1872 3491 1942 3554; x_wconf 92' lang='deu'>ın</span>
-      <span class='ocrx_word' id='word_1_278' title='bbox 1974 3490 2188 3555; x_wconf 87' lang='deu'>ıhrem</span>
+      <span class='ocrx_word' id='word_1_277' title='bbox 1872 3491 1942 3554; x_wconf 92' lang='deu'>in</span>
+      <span class='ocrx_word' id='word_1_278' title='bbox 1974 3490 2188 3555; x_wconf 87' lang='deu'>ihrem</span>
       <span class='ocrx_word' id='word_1_279' title='bbox 2222 3490 2446 3556; x_wconf 97' lang='deu'>Leben</span>
       <span class='ocrx_word' id='word_1_280' title='bbox 2478 3491 2753 3556; x_wconf 96' lang='deu'>zurecht</span>
       <span class='ocrx_word' id='word_1_281' title='bbox 2784 3516 2868 3556; x_wconf 92' lang='deu'>zu</span>

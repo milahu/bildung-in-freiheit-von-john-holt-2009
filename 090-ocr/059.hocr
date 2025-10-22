@@ -24,7 +24,7 @@
       <span class='ocrx_word' id='word_1_9' title='bbox 2509 401 3045 468; x_wconf 96'>verantwortlich</span>
      </span>
      <span class='ocr_line' id='line_1_2' title="bbox 338 511 3045 598; baseline 0.001 -21; x_size 88; x_descenders 21; x_ascenders 26">
-      <span class='ocrx_word' id='word_1_10' title='bbox 338 511 509 578; x_wconf 91'>sınd.</span>
+      <span class='ocrx_word' id='word_1_10' title='bbox 338 511 509 578; x_wconf 91'>sind.</span>
       <span class='ocrx_word' id='word_1_11' title='bbox 557 512 774 578; x_wconf 96'>Einen</span>
       <span class='ocrx_word' id='word_1_12' title='bbox 816 511 1182 598; x_wconf 96'>Ausgleich</span>
       <span class='ocrx_word' id='word_1_13' title='bbox 1226 511 1565 578; x_wconf 96'>zwischen</span>
@@ -39,7 +39,7 @@
       <span class='ocrx_word' id='word_1_20' title='bbox 888 622 1144 688; x_wconf 96'>Kinder</span>
       <span class='ocrx_word' id='word_1_21' title='bbox 1171 647 1254 688; x_wconf 96'>zu</span>
       <span class='ocrx_word' id='word_1_22' title='bbox 1288 622 1568 688; x_wconf 93'>erzielen</span>
-      <span class='ocrx_word' id='word_1_23' title='bbox 1599 623 1679 688; x_wconf 87'>ıst</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 1599 623 1679 688; x_wconf 87'>ist</span>
       <span class='ocrx_word' id='word_1_24' title='bbox 1711 622 2134 708; x_wconf 95'>schwieriger,</span>
       <span class='ocrx_word' id='word_1_25' title='bbox 2168 623 2255 689; x_wconf 96'>als</span>
       <span class='ocrx_word' id='word_1_26' title='bbox 2287 648 2572 689; x_wconf 96'>unseren</span>
@@ -167,7 +167,7 @@
       <span class='ocrx_word' id='word_1_125' title='bbox 880 1720 993 1784; x_wconf 93'>wir</span>
       <span class='ocrx_word' id='word_1_126' title='bbox 1019 1719 1409 1803; x_wconf 96' lang='deu'>heutzutage</span>
       <span class='ocrx_word' id='word_1_127' title='bbox 1438 1718 1579 1784; x_wconf 96'>und</span>
-      <span class='ocrx_word' id='word_1_128' title='bbox 1609 1719 1677 1783; x_wconf 90' lang='deu'>ın</span>
+      <span class='ocrx_word' id='word_1_128' title='bbox 1609 1719 1677 1783; x_wconf 90' lang='deu'>in</span>
       <span class='ocrx_word' id='word_1_129' title='bbox 1706 1743 2009 1784; x_wconf 92'>unserem</span>
       <span class='ocrx_word' id='word_1_130' title='bbox 2038 1718 2347 1802; x_wconf 95' lang='deu'>heutigen</span>
       <span class='ocrx_word' id='word_1_131' title='bbox 2375 1718 2676 1784; x_wconf 89' lang='deu'>Zeitalter</span>

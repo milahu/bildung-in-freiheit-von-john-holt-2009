@@ -21,7 +21,7 @@
       <span class='ocrx_word' id='word_1_6' title='bbox 1510 429 1719 496; x_wconf 95'>ihnen</span>
       <span class='ocrx_word' id='word_1_7' title='bbox 1761 430 2058 515; x_wconf 96'>befasst),</span>
       <span class='ocrx_word' id='word_1_8' title='bbox 2098 432 2218 497; x_wconf 92'>wie</span>
-      <span class='ocrx_word' id='word_1_9' title='bbox 2261 432 2350 497; x_wconf 92'>sıe</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 2261 432 2350 497; x_wconf 92'>sie</span>
       <span class='ocrx_word' id='word_1_10' title='bbox 2393 457 2502 497; x_wconf 96'>am</span>
       <span class='ocrx_word' id='word_1_11' title='bbox 2544 431 2778 497; x_wconf 96'>besten</span>
       <span class='ocrx_word' id='word_1_12' title='bbox 2820 432 3069 498; x_wconf 96'>lernen.</span>
@@ -65,7 +65,7 @@
      <span class='ocr_line' id='line_1_5' title="bbox 366 869 2414 947; baseline 0 -12; x_size 78; x_descenders 12; x_ascenders 26">
       <span class='ocrx_word' id='word_1_43' title='bbox 366 869 643 947; x_wconf 92'>achtete,</span>
       <span class='ocrx_word' id='word_1_44' title='bbox 676 896 805 936; x_wconf 93'>was</span>
-      <span class='ocrx_word' id='word_1_45' title='bbox 840 871 908 935; x_wconf 91'>ın</span>
+      <span class='ocrx_word' id='word_1_45' title='bbox 840 871 908 935; x_wconf 91'>in</span>
       <span class='ocrx_word' id='word_1_46' title='bbox 944 869 1058 936; x_wconf 96'>der</span>
       <span class='ocrx_word' id='word_1_47' title='bbox 1091 869 1319 936; x_wconf 96'>Klasse</span>
       <span class='ocrx_word' id='word_1_48' title='bbox 1354 869 1835 936; x_wconf 95'>funktionierte</span>
@@ -96,7 +96,7 @@
       <span class='ocrx_word' id='word_1_66' title='bbox 1390 1089 1669 1175; x_wconf 96'>gefallen</span>
       <span class='ocrx_word' id='word_1_67' title='bbox 1702 1089 1937 1167; x_wconf 96'>lassen,</span>
       <span class='ocrx_word' id='word_1_68' title='bbox 1973 1090 2120 1156; x_wconf 93'>dass</span>
-      <span class='ocrx_word' id='word_1_69' title='bbox 2156 1091 2243 1155; x_wconf 88'>sıe</span>
+      <span class='ocrx_word' id='word_1_69' title='bbox 2156 1091 2243 1155; x_wconf 88'>sie</span>
       <span class='ocrx_word' id='word_1_70' title='bbox 2277 1131 2311 1138; x_wconf 87'>-</span>
       <span class='ocrx_word' id='word_1_71' title='bbox 2341 1115 2537 1155; x_wconf 95'>wenn</span>
       <span class='ocrx_word' id='word_1_72' title='bbox 2572 1091 2658 1156; x_wconf 92'>sie</span>
@@ -250,7 +250,7 @@
       <span class='ocrx_word' id='word_1_193' title='bbox 2102 2403 2224 2468; x_wconf 96'>auf</span>
       <span class='ocrx_word' id='word_1_194' title='bbox 2246 2403 2472 2468; x_wconf 96'>seinen</span>
       <span class='ocrx_word' id='word_1_195' title='bbox 2509 2402 2969 2487; x_wconf 93'>Erfahrungen</span>
-      <span class='ocrx_word' id='word_1_196' title='bbox 3005 2403 3072 2466; x_wconf 90'>ın</span>
+      <span class='ocrx_word' id='word_1_196' title='bbox 3005 2403 3072 2466; x_wconf 90'>in</span>
      </span>
      <span class='ocr_line' id='line_1_20' title="bbox 375 2511 3075 2597; baseline -0.001 -19; x_size 85; x_descenders 20; x_ascenders 25">
       <span class='ocrx_word' id='word_1_197' title='bbox 375 2513 1008 2590; x_wconf 89' lang='eng'>Klassenzimmern,</span>
@@ -293,7 +293,7 @@
      </span>
      <span class='ocr_line' id='line_1_23' title="bbox 377 2838 3072 2905; baseline -0.001 0; x_size 85.862091; x_descenders 19.862087; x_ascenders 26">
       <span class='ocrx_word' id='word_1_230' title='bbox 377 2857 533 2905; x_wconf 93'>statt</span>
-      <span class='ocrx_word' id='word_1_231' title='bbox 581 2841 675 2904; x_wconf 90'>ım</span>
+      <span class='ocrx_word' id='word_1_231' title='bbox 581 2841 675 2904; x_wconf 90'>im</span>
       <span class='ocrx_word' id='word_1_232' title='bbox 723 2839 934 2905; x_wconf 95'>Hotel</span>
       <span class='ocrx_word' id='word_1_233' title='bbox 982 2839 1187 2905; x_wconf 92'>lieber</span>
       <span class='ocrx_word' id='word_1_234' title='bbox 1232 2840 1302 2904; x_wconf 92' lang='eng'>in</span>

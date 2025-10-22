@@ -28,7 +28,7 @@
      </span>
      <span class='ocr_line' id='line_1_2' title="bbox 521 539 3058 615; baseline 0.001 -19; x_size 75; x_descenders 18; x_ascenders 23">
       <span class='ocrx_word' id='word_1_13' title='bbox 521 539 1154 614; x_wconf 90'>Satellitenprogramm</span>
-      <span class='ocrx_word' id='word_1_14' title='bbox 1190 541 1250 596; x_wconf 91'>ın</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1190 541 1250 596; x_wconf 91'>in</span>
       <span class='ocrx_word' id='word_1_15' title='bbox 1287 539 1614 613; x_wconf 93'>Maryland,</span>
       <span class='ocrx_word' id='word_1_16' title='bbox 1651 540 2168 615; x_wconf 92'>Homeschooling</span>
       <span class='ocrx_word' id='word_1_17' title='bbox 2202 541 2444 608; x_wconf 96'>betrieb,</span>
@@ -174,7 +174,7 @@
       <span class='ocrx_word' id='word_1_135' title='bbox 1262 1744 1454 1801; x_wconf 96'>besser</span>
       <span class='ocrx_word' id='word_1_136' title='bbox 1487 1744 1723 1801; x_wconf 96'>zurecht</span>
       <span class='ocrx_word' id='word_1_137' title='bbox 1760 1744 1946 1811; x_wconf 93'>käme,</span>
-      <span class='ocrx_word' id='word_1_138' title='bbox 1981 1744 2105 1801; x_wconf 91'>weıl</span>
+      <span class='ocrx_word' id='word_1_138' title='bbox 1981 1744 2105 1801; x_wconf 91'>weil</span>
       <span class='ocrx_word' id='word_1_139' title='bbox 2142 1744 2233 1801; x_wconf 96'>die</span>
       <span class='ocrx_word' id='word_1_140' title='bbox 2269 1744 2479 1801; x_wconf 96'>Schule</span>
       <span class='ocrx_word' id='word_1_141' title='bbox 2516 1744 2602 1801; x_wconf 95'>oft</span>
@@ -274,7 +274,7 @@
       <span class='ocrx_word' id='word_1_218' title='bbox 2076 2508 2283 2565; x_wconf 96'>Schule</span>
       <span class='ocrx_word' id='word_1_219' title='bbox 2310 2509 2538 2582; x_wconf 96'>gingen,</span>
       <span class='ocrx_word' id='word_1_220' title='bbox 2566 2508 2784 2565; x_wconf 93'>konnte</span>
-      <span class='ocrx_word' id='word_1_221' title='bbox 2811 2508 2905 2565; x_wconf 91'>ıch</span>
+      <span class='ocrx_word' id='word_1_221' title='bbox 2811 2508 2905 2565; x_wconf 91'>ich</span>
       <span class='ocrx_word' id='word_1_222' title='bbox 2932 2523 3056 2575; x_wconf 95'>tun,</span>
      </span>
      <span class='ocr_line' id='line_1_21' title="bbox 525 2617 3057 2691; baseline -0.001 -15; x_size 74; x_descenders 17; x_ascenders 23">
@@ -426,7 +426,7 @@
       <span class='ocrx_word' id='word_1_340' title='bbox 869 3911 1129 3987; x_wconf 96' lang='deu'>erhöht,</span>
       <span class='ocrx_word' id='word_1_341' title='bbox 1167 3910 1396 3975; x_wconf 95' lang='deu'>indem</span>
       <span class='ocrx_word' id='word_1_342' title='bbox 1432 3935 1592 3975; x_wconf 95'>man</span>
-      <span class='ocrx_word' id='word_1_343' title='bbox 1628 3910 1770 3974; x_wconf 90' lang='deu'>ıhm</span>
+      <span class='ocrx_word' id='word_1_343' title='bbox 1628 3910 1770 3974; x_wconf 90' lang='deu'>ihm</span>
       <span class='ocrx_word' id='word_1_344' title='bbox 1808 3927 1972 3975; x_wconf 96' lang='deu'>etwa</span>
       <span class='ocrx_word' id='word_1_345' title='bbox 2009 3911 2202 3975; x_wconf 95'>einen</span>
       <span class='ocrx_word' id='word_1_346' title='bbox 2228 3910 2360 3994; x_wconf 96'>Job</span>
@@ -448,7 +448,7 @@
       <span class='ocrx_word' id='word_1_358' title='bbox 367 4143 512 4203; x_wconf 96'>erst,</span>
       <span class='ocrx_word' id='word_1_359' title='bbox 550 4151 746 4191; x_wconf 96'>wenn</span>
       <span class='ocrx_word' id='word_1_360' title='bbox 786 4151 944 4191; x_wconf 93' lang='deu'>man</span>
-      <span class='ocrx_word' id='word_1_361' title='bbox 985 4126 1128 4190; x_wconf 82' lang='deu'>ıhm</span>
+      <span class='ocrx_word' id='word_1_361' title='bbox 985 4126 1128 4190; x_wconf 82' lang='deu'>ihm</span>
       <span class='ocrx_word' id='word_1_362' title='bbox 1169 4126 1340 4191; x_wconf 96'>auch</span>
       <span class='ocrx_word' id='word_1_363' title='bbox 1382 4126 1485 4190; x_wconf 96' lang='deu'>die</span>
       <span class='ocrx_word' id='word_1_364' title='bbox 1527 4126 1744 4209; x_wconf 96' lang='deu'>Dinge</span>

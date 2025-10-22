@@ -23,7 +23,7 @@
       <span class='ocrx_word' id='word_1_8' title='bbox 2258 410 2353 467; x_wconf 95'>bei</span>
       <span class='ocrx_word' id='word_1_9' title='bbox 2401 410 2568 466; x_wconf 94'>ihren</span>
       <span class='ocrx_word' id='word_1_10' title='bbox 2612 409 2926 483; x_wconf 93'>Allergien,</span>
-      <span class='ocrx_word' id='word_1_11' title='bbox 2976 409 3127 466; x_wconf 92'>ıhrer</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 2976 409 3127 466; x_wconf 92'>ihrer</span>
      </span>
      <span class='ocr_line' id='line_1_2' title="bbox 589 518 3124 595; baseline -0.002 -16; x_size 76; x_descenders 18; x_ascenders 23">
       <span class='ocrx_word' id='word_1_12' title='bbox 589 521 1020 579; x_wconf 92'>Hörschwäche</span>
@@ -149,7 +149,7 @@
       <span class='ocrx_word' id='word_1_113' title='bbox 2038 1417 2208 1452; x_wconf 96' lang='deu'>wenn</span>
       <span class='ocrx_word' id='word_1_114' title='bbox 2243 1396 2319 1452; x_wconf 91' lang='deu'>sie</span>
       <span class='ocrx_word' id='word_1_115' title='bbox 2354 1395 2475 1453; x_wconf 88' lang='deu'>sich</span>
-      <span class='ocrx_word' id='word_1_116' title='bbox 2509 1396 2591 1452; x_wconf 89' lang='deu'>ım</span>
+      <span class='ocrx_word' id='word_1_116' title='bbox 2509 1396 2591 1452; x_wconf 89' lang='deu'>im</span>
       <span class='ocrx_word' id='word_1_117' title='bbox 2624 1395 2846 1470; x_wconf 96' lang='deu'>Spiegel</span>
       <span class='ocrx_word' id='word_1_118' title='bbox 2880 1395 2998 1452; x_wconf 96' lang='deu'>sah.</span>
       <span class='ocrx_word' id='word_1_119' title='bbox 3034 1396 3121 1452; x_wconf 96' lang='deu'>Sie</span>
@@ -164,7 +164,7 @@
       <span class='ocrx_word' id='word_1_126' title='bbox 1875 1505 2010 1562; x_wconf 96' lang='deu'>aber</span>
       <span class='ocrx_word' id='word_1_127' title='bbox 2034 1505 2110 1562; x_wconf 96' lang='deu'>sie</span>
       <span class='ocrx_word' id='word_1_128' title='bbox 2137 1504 2354 1578; x_wconf 92' lang='deu'>begriff</span>
-      <span class='ocrx_word' id='word_1_129' title='bbox 2368 1504 2489 1562; x_wconf 92' lang='deu'>sıch</span>
+      <span class='ocrx_word' id='word_1_129' title='bbox 2368 1504 2489 1562; x_wconf 92' lang='deu'>sich</span>
       <span class='ocrx_word' id='word_1_130' title='bbox 2517 1504 2689 1561; x_wconf 96' lang='deu'>selbst</span>
       <span class='ocrx_word' id='word_1_131' title='bbox 2715 1504 2879 1562; x_wconf 96' lang='deu'>nicht</span>
       <span class='ocrx_word' id='word_1_132' title='bbox 2905 1504 2982 1561; x_wconf 93' lang='deu'>als</span>
@@ -214,7 +214,7 @@
      <span class='ocr_line' id='line_1_15' title="bbox 803 1941 3119 2015; baseline 0 -17.966; x_size 74; x_descenders 17; x_ascenders 22">
       <span class='ocrx_word' id='word_1_166' title='bbox 721 1989 767 1998; x_wconf 86'>...</span>
       <span class='ocrx_word' id='word_1_167' title='bbox 803 1941 976 1998; x_wconf 96'>Auch</span>
-      <span class='ocrx_word' id='word_1_168' title='bbox 1012 1942 1094 1997; x_wconf 93' lang='deu'>ım</span>
+      <span class='ocrx_word' id='word_1_168' title='bbox 1012 1942 1094 1997; x_wconf 93' lang='deu'>im</span>
       <span class='ocrx_word' id='word_1_169' title='bbox 1132 1941 1419 1998; x_wconf 95' lang='deu'>Hinblick</span>
       <span class='ocrx_word' id='word_1_170' title='bbox 1455 1941 1564 1998; x_wconf 96'>auf</span>
       <span class='ocrx_word' id='word_1_171' title='bbox 1587 1941 1708 1998; x_wconf 96' lang='deu'>ihre</span>
@@ -373,7 +373,7 @@
      <span class='ocr_line' id='line_1_27' title="bbox 590 3248 3119 3322; baseline 0 -17; x_size 74; x_descenders 17; x_ascenders 22">
       <span class='ocrx_word' id='word_1_298' title='bbox 590 3249 746 3305; x_wconf 96'>einer</span>
       <span class='ocrx_word' id='word_1_299' title='bbox 773 3248 936 3305; x_wconf 93' lang='eng'>Stadt</span>
-      <span class='ocrx_word' id='word_1_300' title='bbox 966 3248 1189 3305; x_wconf 91'>zıehen.</span>
+      <span class='ocrx_word' id='word_1_300' title='bbox 966 3248 1189 3305; x_wconf 91'>ziehen.</span>
       <span class='ocrx_word' id='word_1_301' title='bbox 1222 3251 1331 3305; x_wconf 96'>Für</span>
       <span class='ocrx_word' id='word_1_302' title='bbox 1359 3249 1530 3305; x_wconf 96'>Rosie</span>
       <span class='ocrx_word' id='word_1_303' title='bbox 1562 3249 1750 3321; x_wconf 93'>eignet</span>
