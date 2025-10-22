@@ -363,7 +363,7 @@
       <span class='ocrx_word' id='word_1_256' title='bbox 1399 3988 1711 4044; x_wconf 95'>verfassten</span>
       <span class='ocrx_word' id='word_1_257' title='bbox 1741 3991 2157 4060; x_wconf 96'>Ergänzungen</span>
       <span class='ocrx_word' id='word_1_258' title='bbox 2190 3988 2317 4044; x_wconf 93'>sind</span>
-      <span class='ocrx_word' id='word_1_259' title='bbox 2349 3988 2408 4043; x_wconf 90'>ın</span>
+      <span class='ocrx_word' id='word_1_259' title='bbox 2349 3988 2408 4043; x_wconf 90'>in</span>
       <span class='ocrx_word' id='word_1_260' title='bbox 2440 3988 2621 4044; x_wconf 96'>dieser</span>
       <span class='ocrx_word' id='word_1_261' title='bbox 2650 3987 2950 4044; x_wconf 96'>Schriftart</span>
      </span>
@@ -387,7 +387,7 @@
     <p class='ocr_par' id='par_1_15' lang='deu' title="bbox 589 4203 1201 4276">
      <span class='ocr_line' id='line_1_31' title="bbox 589 4203 1201 4276; baseline 0.002 -17; x_size 73; x_descenders 17; x_ascenders 22">
       <span class='ocrx_word' id='word_1_272' title='bbox 589 4203 1097 4276; x_wconf 96'>gekennzeichnet:</span>
-      <span class='ocrx_word' id='word_1_273' title='bbox 1133 4214 1201 4260; x_wconf 95'>99</span>
+      <span class='ocrx_word' id='word_1_273' title='bbox 1133 4214 1201 4260; x_wconf 95'>”</span>
      </span>
     </p>
 
@@ -398,7 +398,6 @@
      </span>
      <span class='ocr_line' id='line_1_33' title="bbox 427 4736 2797 4800; baseline 0 -15; x_size 79.202202; x_descenders 16.230392; x_ascenders 15.777778">
       <span class='ocrx_word' id='word_1_276' title='bbox 427 4736 476 4800; x_wconf 96'>8</span>
-      <span class='ocrx_word' id='word_1_277' title='bbox 2794 4783 2797 4785; x_wconf 70' lang='eng'>|</span>
      </span>
     </p>
    </div>
