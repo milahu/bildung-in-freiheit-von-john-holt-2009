@@ -48,10 +48,10 @@ geschichtlichen und gesellschaftlichen Hintergründen des freien Lernens wissen 
 
 ## scans
 
-### TODO_BOOK_TORRENT_NAME
+### bildung.in.freiheit.von.john.holt.2009.600dpi.tiff.german.book.scan
 
 ```
-TODO_BOOK_TORRENT_MAGNET_LINK
+magnet:?xt=urn:btih:c189f0903adbd3f2ce3e5a1e9f61be1efb8311a8&dn=bildung.in.freiheit.von.john.holt.2009.600dpi.tiff.german.book.scan&xl=1626296076&tr=udp%3A%2F%2F45.9.60.30%3A6969%2Fannounce&tr=udp%3A%2F%2F185.216.179.62%3A25%2Fannounce&tr=udp%3A%2F%2F93.158.213.92%3A1337%2Fannounce&tr=udp%3A%2F%2F107.189.2.131%3A1337%2Fannounce&piece_size=4194304
 ```
 
 ## mirrors
